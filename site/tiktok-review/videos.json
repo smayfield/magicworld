@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22T14:15:59Z",
+ "updated": "2026-12-27T00:59:37Z",
  "removed": [
   "ZPL39yXFG",
   "ZTPJo9t6F",
@@ -39,6 +39,663 @@
   "ZT8jsT8nF"
  ],
  "videos": [
+  {
+   "id": "ZPFqDcFXv",
+   "url": "https://www.tiktok.com/t/ZPFqDcFXv/",
+   "sent": "2026-12-26T01:19:05Z",
+   "note": "Calendar map",
+   "creator": "user77716177932233",
+   "summary": "A homemade alternative to a Skylight calendar, styled as the Marauder's Map. It runs with a Raspberry Pi and Home Assistant, controls the lights as candles, and shows footprints where motion sensors pick someone up.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFVd1PSP",
+   "url": "https://www.tiktok.com/t/ZPFVd1PSP/",
+   "sent": "2026-12-25T15:18:13Z",
+   "note": "goatsinapond on TikTok",
+   "creator": "goatsinapond",
+   "summary": "Silo, a new home media server pitched as an alternative to Plex, Jellyfin and Emby. The creator is running it in Kubernetes and thinks it looks promising.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5K6vhHN",
+   "url": "https://www.tiktok.com/t/ZT5K6vhHN/",
+   "sent": "2026-12-25T04:11:20Z",
+   "note": "Arch diagrams",
+   "creator": "nsaraevhq",
+   "summary": "Archify, a free, open-source skill that turns an idea, plan or codebase into an interactive HTML diagram. It has 10 diagram types plus PR walkthroughs, and works in Claude Code, Codex and Cursor.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5K6LEbg",
+   "url": "https://www.tiktok.com/t/ZT5K6LEbg/",
+   "sent": "2026-12-25T03:25:04Z",
+   "note": "nsaraev.archive on TikTok",
+   "creator": "nsaraev.archive",
+   "summary": "Andrew Ng's new three-hour, single-video course on becoming an AI engineer: using agents, writing better prompts and building your own AI apps.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5wgv3mq",
+   "url": "https://www.tiktok.com/t/ZT5wgv3mq/",
+   "sent": "2026-12-24T23:14:28Z",
+   "note": "Chris Gravitas on TikTok",
+   "creator": "gravitasai",
+   "summary": "Anthropic's /big-bets skill for Claude Code, a beta for people building a business. It reads your repos and past conversations to find gaps and more ambitious ideas. Said to be on Max and Ultra plans only for now.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPF4LRoac",
+   "url": "https://www.tiktok.com/t/ZPF4LRoac/",
+   "sent": "2026-12-24T23:06:19Z",
+   "note": "Chase AI on TikTok",
+   "creator": "chase_ai_",
+   "summary": "Building your own Jarvis-style Claude setup in six steps: describe your week out loud so Claude can turn repeat tasks into skills, put them on a schedule, and give it a memory in Obsidian with folders for raw notes, a wiki and finished work.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT53foRcL",
+   "url": "https://www.tiktok.com/t/ZT53foRcL/",
+   "sent": "2026-12-23T21:48:47Z",
+   "note": "nsaraevhq on TikTok",
+   "creator": "nsaraevhq",
+   "summary": "A 10-minute, step-by-step walkthrough by J.D. Marten on building autonomous AI agents with Claude Code and Obsidian.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT53U5mf2",
+   "url": "https://www.tiktok.com/t/ZT53U5mf2/",
+   "sent": "2026-12-23T21:23:30Z",
+   "note": "Chase AI on TikTok",
+   "creator": "chase_ai_",
+   "summary": "Slides laying out a \"Claude Agentic OS\": Opus 5.5 or GPT-6 Astra as the brain, Jev to route between models, Whisper and Kokoro for local voice, Obsidian for memory, and custom skills for repeat work.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5c78LwY",
+   "url": "https://www.tiktok.com/t/ZT5c78LwY/",
+   "sent": "2026-12-23T17:47:32Z",
+   "note": "Arti Miller on TikTok",
+   "creator": "viralex.aii",
+   "summary": "Setting up OpenJarvis, Stanford's free, open-source personal assistant that runs on your own computer: paste the repo link into Claude Code to install it, pick a voice, then connect your email and calendar.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPF9oDvyo",
+   "url": "https://www.tiktok.com/t/ZPF9oDvyo/",
+   "sent": "2026-12-23T03:08:34Z",
+   "note": "morenicksaraev on TikTok",
+   "creator": "morenicksaraev",
+   "summary": "SpannerCG, a free, open-source tool from Google Cloud that maps how your whole project connects, so Claude Code or Codex can check the map over MCP instead of searching files. Said to cut usage by up to half.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5WEmLKa",
+   "url": "https://www.tiktok.com/t/ZT5WEmLKa/",
+   "sent": "2026-12-22T10:39:16Z",
+   "note": "nicksrv.clips on TikTok",
+   "creator": "nicksrv.clips",
+   "summary": "Anthropic's four-page blueprint for building AI agents on Opus 5.6. The suggestion is to paste all four pages into Claude Code so it follows them whenever it builds you an agent.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5WErR7x",
+   "url": "https://www.tiktok.com/t/ZT5WErR7x/",
+   "sent": "2026-12-22T10:30:59Z",
+   "note": "Infinity AI on TikTok",
+   "creator": "infinityaiguide",
+   "summary": "From Infinity AI. TikTok blocks this one in your region, so I couldn't read what it covers.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5WSRsn7",
+   "url": "https://www.tiktok.com/t/ZT5WSRsn7/",
+   "sent": "2026-12-22T00:01:12Z",
+   "note": "nicksaraevdaily on TikTok",
+   "creator": "nicksaraevdaily",
+   "summary": "Andrej Karpathy's coding rules as a single CLAUDE.md file (230,000+ GitHub stars), for Claude Code, Cursor and Codex: think and ask first, keep it simple, change only what was asked, and keep checking the work.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFaEGEvv",
+   "url": "https://www.tiktok.com/t/ZPFaEGEvv/",
+   "sent": "2026-12-21T16:15:40Z",
+   "note": "Grant Harting on TikTok",
+   "creator": "grant_harting",
+   "summary": "A pharmacist talks through combining over-the-counter pain relievers from Walmart, and pushes back on calling the result \"near opioid.\" It's general information, so check with your own pharmacist before trying any combination.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5sxbaXV",
+   "url": "https://www.tiktok.com/t/ZT5sxbaXV/",
+   "sent": "2026-12-20T04:09:03Z",
+   "note": "Coachspitz.ai on TikTok",
+   "creator": "coachspitz.ai",
+   "summary": "A \"god mode\" Claude setup: one Opus 5.5 planner on extra-high effort running a crew of Haiku agents with verification loops, auto-compact at 40%, a clear folder structure, self-improving skills and one shared second brain.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFfnsHg6",
+   "url": "https://www.tiktok.com/t/ZPFfnsHg6/",
+   "sent": "2026-12-20T00:23:53Z",
+   "note": "saraevarchive on TikTok",
+   "creator": "saraevarchive",
+   "summary": "RIP GPT 6.3 Astra, a free GitHub tool that checks your computer and sets up the strongest local AI model it can run out of 210 ranked options. It also raises chat memory from Ollama's 4K default to as much as 64K tokens.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFy8GV7w",
+   "url": "https://www.tiktok.com/t/ZPFy8GV7w/",
+   "sent": "2026-12-19T11:43:08Z",
+   "note": "Armin Sabe on TikTok",
+   "creator": "arminsaberz",
+   "summary": "A 30-second explainer on n8n, which connects your apps and runs tasks automatically from steps you drag onto a canvas, with AI in any step. Use the paid cloud version or host it yourself for free.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5gUBXcR",
+   "url": "https://www.tiktok.com/t/ZT5gUBXcR/",
+   "sent": "2026-12-19T03:15:03Z",
+   "note": "Ron's Car Talk & Gear on TikTok",
+   "creator": "ronscartalkandgear",
+   "summary": "A recall alert: Honda and Toyota are said to be recalling about 1.6 million more vehicles worldwide over Takata airbags, including Acura and Lexus. Check your VIN on NHTSA's recall site.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFBFv1X7",
+   "url": "https://www.tiktok.com/t/ZPFBFv1X7/",
+   "sent": "2026-12-17T02:51:34Z",
+   "note": "saraev.clips on TikTok",
+   "creator": "saraev.clips",
+   "summary": "SleepyToken, a free tool that uses leftover Claude Code limits overnight. It reads your old AI chats and notes, picks unfinished ideas, plans them and starts building, switching between Claude Code, Codex and Gemini CLI as limits run out.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFBFe8Y3",
+   "url": "https://www.tiktok.com/t/ZPFBFe8Y3/",
+   "sent": "2026-12-17T02:47:43Z",
+   "note": "saraevuploads on TikTok",
+   "creator": "saraevuploads",
+   "summary": "A 34-minute walkthrough from an Anthropic engineer who runs 50+ Claude Code agents in one loop: a chief agent holds the full context, PM agents split the work into isolated tasks, and workers pick them up.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5XfFo31",
+   "url": "https://www.tiktok.com/t/ZT5XfFo31/",
+   "sent": "2026-12-16T22:50:00Z",
+   "note": "PromptiFex on TikTok",
+   "creator": "promptifexappofficial",
+   "summary": "OpenUltra, a free Jarvis-style voice assistant for your PC, based on Stanford's OpenJarvis. It opens apps, reads email, checks your calendar and can look at your screen. Setup is pasting a guide into Claude Code and adding a free NVIDIA key.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFkQVohn",
+   "url": "https://www.tiktok.com/t/ZPFkQVohn/",
+   "sent": "2026-12-16T22:49:06Z",
+   "note": "TWiT on TikTok",
+   "creator": "twittok",
+   "summary": "TWiT looks at Arke, a File Explorer replacement for Windows, built in Rust on the same GPU-accelerated interface as the Zed editor. The hosts rave about its speed and looks.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5QEWUQb",
+   "url": "https://www.tiktok.com/t/ZT5QEWUQb/",
+   "sent": "2026-12-16T11:13:22Z",
+   "note": "Chase AI on TikTok",
+   "creator": "chase_ai_",
+   "summary": "Ten ways people make Claude Code worse, from Anthropic's tests: forcing subagents added 55% cost with no gain, a reviewer on every step added 89%, and \"double-check your work\" added 23%. Run /doctor prompt-audit to check your setup.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5Qj5QVG",
+   "url": "https://www.tiktok.com/t/ZT5Qj5QVG/",
+   "sent": "2026-12-15T23:29:24Z",
+   "note": "Overnight prompt",
+   "creator": "themarketinginternss",
+   "summary": "A short clip of an overnight prompt for Claude: \"I'm going to bed. You're not,\" telling it to keep working through the plan step by step. No narration, so pause it to copy the full prompt.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5QjNBMr",
+   "url": "https://www.tiktok.com/t/ZT5QjNBMr/",
+   "sent": "2026-12-15T23:27:15Z",
+   "note": "Nvidia nemotron 3.5 and opencode",
+   "creator": "sigmaflowai2",
+   "summary": "NVIDIA's Nemotron 3.5 Super is free inside OpenCode, an open-source tool like Claude Code, with up to a million tokens of context. It's free for a limited time and NVIDIA logs what you send, so keep work code out of it.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFFthR4S",
+   "url": "https://www.tiktok.com/t/ZPFFthR4S/",
+   "sent": "2026-12-14T01:17:22Z",
+   "note": "Calm bricks",
+   "creator": "mineborder",
+   "summary": "Calm Bricks, a cozy PC game about building brick sets: open numbered bags, sort pieces, follow 3D instructions or build freely. Due early next year and open for wishlisting.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFFqj1Sx",
+   "url": "https://www.tiktok.com/t/ZPFFqj1Sx/",
+   "sent": "2026-12-14T00:31:29Z",
+   "note": "Lemon cake",
+   "creator": "emiko.satoshi",
+   "summary": "A flourless lemon cake: boil two whole lemons for an hour, remove the seeds and blend, then mix with 4 eggs, 2 cups of almond flour, 3/4 cup of honey, vanilla and baking powder. Bake at 350°F for 55 minutes.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFFrUABG",
+   "url": "https://www.tiktok.com/t/ZPFFrUABG/",
+   "sent": "2026-12-13T21:36:48Z",
+   "note": "Apple muffins",
+   "creator": "maleek.brickell.health",
+   "summary": "Flourless apple oat muffins: two grated apples, 2 cups of rolled oats, two eggs and a teaspoon of cinnamon, baked in a lined tin at 350°F for 30 minutes.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5aXdHq6",
+   "url": "https://www.tiktok.com/t/ZT5aXdHq6/",
+   "sent": "2026-12-13T21:30:57Z",
+   "note": "Zupa soup",
+   "creator": "najmuddinsafi25",
+   "summary": "A 30-minute zuppa Toscana with no cream: a can of white beans blended into chicken broth, a pound of browned Italian sausage, two sliced potatoes, garlic powder and red pepper flakes. Simmer 15 minutes, then add kale.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5aQE4wH",
+   "url": "https://www.tiktok.com/t/ZT5aQE4wH/",
+   "sent": "2026-12-13T21:26:29Z",
+   "note": "Chicken pot pie soup",
+   "creator": "miles.laurent.health",
+   "summary": "A 20-minute crustless chicken pot pie soup: a block of cream cheese melted into hot broth, two shredded cooked chicken breasts, a cup of frozen peas and carrots, and dried thyme. Simmer 10 minutes.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT55kacd4",
+   "url": "https://www.tiktok.com/t/ZT55kacd4/",
+   "sent": "2026-12-13T06:15:37Z",
+   "note": "Msi",
+   "creator": "merosys.gg",
+   "summary": "A Windows gaming tweak: use the MSI Mode utility as admin to switch your graphics card to message-signaled interrupts, then restart. Only change devices that list MSI as supported; yours may already be on.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFRU36fu",
+   "url": "https://www.tiktok.com/t/ZPFRU36fu/",
+   "sent": "2026-12-12T14:27:28Z",
+   "note": "Handoffs",
+   "creator": "aiteasy1",
+   "summary": "Six tips for Claude Code handoff notes as an alternative to compacting, which can carry old mistakes forward. The first: have Claude write a handoff file that opens with the goal before you end a long session.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFRBKsyN",
+   "url": "https://www.tiktok.com/t/ZPFRBKsyN/",
+   "sent": "2026-12-12T14:05:07Z",
+   "note": "Bread",
+   "creator": "morejoey",
+   "summary": "A first-timer tests a simple bread recipe: 4 cups of flour, a tablespoon of instant yeast, a teaspoon of salt and 2 cups of warm water. Watch it for the rise and bake times.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5ywsJ1k",
+   "url": "https://www.tiktok.com/t/ZT5ywsJ1k/",
+   "sent": "2026-12-12T14:02:46Z",
+   "note": "Soup",
+   "creator": "scottfreeman772",
+   "summary": "A 20-minute copycat of Chili's chicken enchilada soup: a can of refried beans whisked into hot chicken broth, plus a pound of rotisserie chicken, a jar of salsa, two handfuls of spinach and cumin. Simmer 10 minutes.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFRkDu4m",
+   "url": "https://www.tiktok.com/t/ZPFRkDu4m/",
+   "sent": "2026-12-12T13:36:43Z",
+   "note": "Chicken cheddar soup",
+   "creator": "jackson.phillips.health",
+   "summary": "A 20-minute chicken broccoli cheddar soup: a tub of cottage cheese blended into hot chicken broth, plus broccoli, shredded carrot, a pound of rotisserie chicken and garlic powder. Simmer 10 minutes, then stir in a cup of sharp cheddar.",
+   "topic": "other"
+  },
+  {
+   "id": "ZT5yc3kEY",
+   "url": "https://www.tiktok.com/t/ZT5yc3kEY/",
+   "sent": "2026-12-12T12:37:42Z",
+   "note": "Top tools",
+   "creator": "coachspitz.ai",
+   "summary": "Four GitHub repos for better AI coding: garrytan/gstack (review, QA and evidence-backed pull requests), pstack from cursor/plugins (filters out sloppy code), mattpocock/skills, and Karpathy's LLM Wiki (a persistent project wiki).",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5yjNGdY",
+   "url": "https://www.tiktok.com/t/ZT5yjNGdY/",
+   "sent": "2026-12-12T01:10:13Z",
+   "note": "Token economizer",
+   "creator": "robonuggets",
+   "summary": "Token Economizer, a free, open-source plugin from Microsoft Research that hides tools your coding agent never uses. Microsoft's own tests showed 18 to 31% lower cost, and it works with Claude Code, Codex and Copilot CLI.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFdyGJMg",
+   "url": "https://www.tiktok.com/t/ZPFdyGJMg/",
+   "sent": "2026-12-12T00:11:41Z",
+   "note": "Odd",
+   "creator": "coachspitz.ai",
+   "summary": "ODS, a free one-command install that turns a PC or Mac into a private AI server. It picks a model for your GPU and sets up chat, voice, agents, n8n, private search and ComfyUI.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5UWTU3p",
+   "url": "https://www.tiktok.com/t/ZT5UWTU3p/",
+   "sent": "2026-12-11T22:38:52Z",
+   "note": "All day Claude",
+   "creator": "joebenscoter",
+   "summary": "An \"all day\" Claude setup to avoid hitting limits: Fable for the hardest 5% of problems, Opus as the daily driver, Sonnet for simple work, and telling Opus explicitly to hand tasks to the smaller models.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPF1HfohR",
+   "url": "https://www.tiktok.com/t/ZPF1HfohR/",
+   "sent": "2026-12-11T00:30:21Z",
+   "note": "Grill me skill",
+   "creator": "dontsleeponai4real",
+   "summary": "How Anthropic suggests prompting Claude for builds: say what \"done\" looks like before giving any steps, have it research best practices before coding, and give context in the right order instead of a long list of instructions.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5BjBHcp",
+   "url": "https://www.tiktok.com/t/ZT5BjBHcp/",
+   "sent": "2026-12-10T04:11:37Z",
+   "note": "Setup at work!!!!!",
+   "creator": "nicksrv.clips",
+   "summary": "Running three Claude models together in Claude Code: Sonnet 5.5 leads and writes the code, Opus 5.5 advises only when needed (claude --model sonnet --advisor opus), and Haiku subagents map the repo and audit the changes in a throwaway worktree.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNKbKXeN",
+   "url": "https://www.tiktok.com/t/ZPNKbKXeN/",
+   "sent": "2026-12-10T00:04:16Z",
+   "note": "Tauane Fernandez F. on TikTok",
+   "creator": "0_f.fusinato_tauane",
+   "summary": "From Tauane Fernandez F. The creator has set this video to private, so I couldn't read what it covers.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPNnHyAAr",
+   "url": "https://www.tiktok.com/t/ZPNnHyAAr/",
+   "sent": "2026-12-07T03:42:23Z",
+   "note": "Winex",
+   "creator": "cogangtungngay862",
+   "summary": "A test of Winux, a free Linux system that looks almost identical to Windows 11, on an old laptop Microsoft considers too outdated for the real thing.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPNtkqmsF",
+   "url": "https://www.tiktok.com/t/ZPNtkqmsF/",
+   "sent": "2026-12-06T17:34:12Z",
+   "note": "user803775681581 on TikTok",
+   "creator": "user803775681581",
+   "summary": "Part 1 of 2 on Anthropic's newer prompting advice, applied to non-coding work: five common mistakes, starting with over-steering and over-explaining, with a replacement prompt for each.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNGEJRaH",
+   "url": "https://www.tiktok.com/t/ZPNGEJRaH/",
+   "sent": "2026-12-06T14:59:05Z",
+   "note": "Asd ste100",
+   "creator": "vasilijnevlev",
+   "summary": "A fix for wall-of-text AI answers: ask it to rewrite in Simplified Technical English (ASD-STE100), the strict style made for aircraft maintenance manuals, with a dictionary of about 900 approved words.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNgWBBGB",
+   "url": "https://www.tiktok.com/t/ZPNgWBBGB/",
+   "sent": "2026-12-05T00:18:27Z",
+   "note": "Trader",
+   "creator": "its_that_one_ai_guy",
+   "summary": "The Trader skill, a free set of 11 Claude skills for automated trading, including a \"Time Machine\" that simulates outcomes first. The creator is testing it with $500, so there are no results yet, and the setup is by comment only.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5Ranngn",
+   "url": "https://www.tiktok.com/t/ZT5Ranngn/",
+   "sent": "2026-12-04T23:57:11Z",
+   "note": "Hilary Combs on TikTok",
+   "creator": "heyhilarycombs",
+   "summary": "An \"open threads\" prompt for people with too many Claude chats going: each night it lists every unfinished thread in a dashboard, with its status, next action and a link back.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5eN6KEx",
+   "url": "https://www.tiktok.com/t/ZT5eN6KEx/",
+   "sent": "2026-12-04T00:46:42Z",
+   "note": "Lucas | AI Video Lab on TikTok",
+   "creator": "lucas.ai.video.la",
+   "summary": "From Lucas, an AI video creator. TikTok blocks this one in your region, so I couldn't read what it covers.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5eRc6te",
+   "url": "https://www.tiktok.com/t/ZT5eRc6te/",
+   "sent": "2026-12-04T00:27:22Z",
+   "note": "Christelle|Claude AI&Workflows on TikTok",
+   "creator": "claude.with.christelle",
+   "summary": "Slides on eight days of Anthropic releases: turning chats into apps with their own icon and window, computer use (beta), Claude Ship for reviewing and fixing code changes, and a redesigned mobile app.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZT5JkC4Jy",
+   "url": "https://www.tiktok.com/t/ZT5JkC4Jy/",
+   "sent": "2026-12-03T18:20:28Z",
+   "note": "aiteasy on TikTok",
+   "creator": "aiteasy1",
+   "summary": "Five short codes to put in front of a Claude prompt, such as L99 for a committed answer instead of \"it depends\" and OODA for help with a decision. These are prompting habits, not official commands.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPN4UmkXa",
+   "url": "https://www.tiktok.com/t/ZPN4UmkXa/",
+   "sent": "2026-12-03T02:16:04Z",
+   "note": "Daily Dev Drops on TikTok",
+   "creator": "dev.daily.drops",
+   "summary": "ECC, a free Claude Code setup with 72 agents, 328 skills and 99 commands, said to have more GitHub stars than Claude Code itself (311,000). It plans work, reviews code from a fresh context, scans for security problems and saves what worked as new skills.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTPEy7YL5",
+   "url": "https://www.tiktok.com/t/ZTPEy7YL5/",
+   "sent": "2026-12-02T01:19:07Z",
+   "note": "NEXTPATH | AI | chatgpt on TikTok",
+   "creator": "nextpath.ai",
+   "summary": "Slides of money-planning prompts for AI, starting with an \"income stream map\" that asks for seven possible income sources for your situation, with cost, risk and a 12-month roadmap.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNCUCoq2",
+   "url": "https://www.tiktok.com/t/ZPNCUCoq2/",
+   "sent": "2026-12-02T01:16:37Z",
+   "note": "nicksrv.clips on TikTok",
+   "creator": "nicksrv.clips",
+   "summary": "A free one-hour Claude course in a single video, by @0xtobiet_ on X, covering both building things with Claude and automating your work with it.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNCNcgBb",
+   "url": "https://www.tiktok.com/t/ZPNCNcgBb/",
+   "sent": "2026-12-01T23:07:23Z",
+   "note": "Adam @ Viable Edge on TikTok",
+   "creator": "theviableedge",
+   "summary": "Five Claude Duet setups: one-screen briefs before each meeting, reply watches that chase people for you, a dashboard rebuilt every morning, editing what it remembers about you, and a Friday retro where it suggests its own improvements.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNCLGN6Y",
+   "url": "https://www.tiktok.com/t/ZPNCLGN6Y/",
+   "sent": "2026-12-01T22:49:53Z",
+   "note": "saraevuploads on TikTok",
+   "creator": "saraevuploads",
+   "summary": "DeepSeek Harness, a free, open-source alternative to Claude Code with 53 built-in tools. The model, tools, memory and agent loop are all swappable plugins, it runs locally, and it can use Claude Code or Codex as subagents.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNHSEss2",
+   "url": "https://www.tiktok.com/t/ZPNHSEss2/",
+   "sent": "2026-11-30T02:33:27Z",
+   "note": "Alyssa with AI | CPA on TikTok",
+   "creator": "alyssa.with.ai",
+   "summary": "A reminder to start from Anthropic's ready-made skills on GitHub instead of building your own from scratch, then adapt them to your setup.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTP3xocgR",
+   "url": "https://www.tiktok.com/t/ZTP3xocgR/",
+   "sent": "2026-11-30T01:21:23Z",
+   "note": "Build in Public on TikTok",
+   "creator": "build_in_public",
+   "summary": "How to get an animated Gmail profile picture: have Gemini animate your logo, convert the MP4 to a GIF, then upload it as your Google account picture.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTP35H4Ug",
+   "url": "https://www.tiktok.com/t/ZTP35H4Ug/",
+   "sent": "2026-11-30T00:18:39Z",
+   "note": "Oz.bricks on TikTok",
+   "creator": "ozbricks19",
+   "summary": "A slide post on BrickVivid's cheap LEGO copies, using its $99.99 X-Mansion set as the example and hinting that \"cheaper at first\" has a catch.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPNH1S7wv",
+   "url": "https://www.tiktok.com/t/ZPNH1S7wv/",
+   "sent": "2026-11-30T00:01:20Z",
+   "note": "Kidd on TikTok",
+   "creator": "totswclips",
+   "summary": "A LEGO Star Wars creator criticizes BrickVivid for selling copies of LEGO sets using LEGO's own product photos and prices, and expects a lawsuit.",
+   "topic": "other"
+  },
+  {
+   "id": "ZTP3yonNS",
+   "url": "https://www.tiktok.com/t/ZTP3yonNS/",
+   "sent": "2026-11-29T23:52:21Z",
+   "note": "nicksaraevdaily on TikTok",
+   "creator": "nicksaraevdaily",
+   "summary": "Running private AI at home on a used HP server that costs under $200, using Brian Roemmele's free write-up. A second guide covers running without a GPU on any PC or Mac from 2017 or later.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTP3dxWJP",
+   "url": "https://www.tiktok.com/t/ZTP3dxWJP/",
+   "sent": "2026-11-29T19:48:02Z",
+   "note": "Toy Kingdom",
+   "creator": "primusthecreator",
+   "summary": "A visit to Roy's Toy Kingdom in Ohio, with a huge Transformers selection: G1 reissues, Masterpiece figures and newer releases like Nemesis, plus the TMNT collab figures.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPNujmVyn",
+   "url": "https://www.tiktok.com/t/ZPNujmVyn/",
+   "sent": "2026-11-29T17:19:03Z",
+   "note": "saraev.clips on TikTok",
+   "creator": "saraev.clips",
+   "summary": "Five free Claude Code plugins, including Claude Mem (memory across sessions), Find Skills (finds and installs skills for you), AnyDoc (turns Office files into clean text that uses fewer tokens) and Claude Code Setup (scans your project).",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNfSRaxU",
+   "url": "https://www.tiktok.com/t/ZPNfSRaxU/",
+   "sent": "2026-11-27T15:35:30Z",
+   "note": "Curious Minds on TikTok",
+   "creator": "curiousmindshub_",
+   "summary": "Four time-management rules on one slide: 8+8+8 (work, sleep, yourself), 1-3-5 (one big goal, three key tasks, five quick wins), 10 minutes of focus then 2 of rest, and 90 minutes a day for 90 days on one goal.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPNAuEu68",
+   "url": "https://www.tiktok.com/t/ZPNAuEu68/",
+   "sent": "2026-11-25T17:02:03Z",
+   "note": "nicksaraevdaily on TikTok",
+   "creator": "nicksaraevdaily",
+   "summary": "A Claude Code setting for long tasks: use /autocompact to summarize the conversation earlier, around 400K tokens, instead of waiting until it's nearly full, because recall gets worse as the context fills (\"context rot\").",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNSc3kmX",
+   "url": "https://www.tiktok.com/t/ZPNSc3kmX/",
+   "sent": "2026-11-25T04:27:27Z",
+   "note": "paulcodes on TikTok",
+   "creator": "paulcodes4",
+   "summary": "A demo of a purple and white glassmorphism admin dashboard built with React and CSS, with analytics charts, user management and hover animations. No narration.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTPpSgqNF",
+   "url": "https://www.tiktok.com/t/ZTPpSgqNF/",
+   "sent": "2026-11-25T01:07:46Z",
+   "note": "nsaraev.archive on TikTok",
+   "creator": "nsaraev.archive",
+   "summary": "A free one-hour Google course on building AI agents from scratch: a first agent, persistent memory, long-running loops, your own MCP server (and how MCP differs from APIs), then connecting several agents.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNSSb6xb",
+   "url": "https://www.tiktok.com/t/ZPNSSb6xb/",
+   "sent": "2026-11-24T23:28:42Z",
+   "note": "fksabdieldanni on TikTok",
+   "creator": "fksabdieldanni",
+   "summary": "Part 1 of a breakdown of a talk by Lydia Hallie of the Claude Code team: five things people still do by hand in every session, what handles each one now, and a setup to copy. The theme is managing dozens of sessions rather than steering one.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNSMnSbK",
+   "url": "https://www.tiktok.com/t/ZPNSMnSbK/",
+   "sent": "2026-11-24T22:36:45Z",
+   "note": "nsaraevhq on TikTok",
+   "creator": "nsaraevhq",
+   "summary": "Claude Cookbooks, Anthropic's official GitHub collection of 91+ free notebooks. He suggests starting with the customer service agent, memory, chief of staff agent, text-to-SQL data analyst, and cost and latency recipes.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNkg6Csw",
+   "url": "https://www.tiktok.com/t/ZPNkg6Csw/",
+   "sent": "2026-11-24T02:22:42Z",
+   "note": "BAck when",
+   "creator": "jordan_the_stallion8",
+   "summary": "Back When TV, a Roku app that recreates old-school television: 90s cartoons, a Saturday morning cartoon channel, music videos, and real commercials from the 50s through the 90s.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPNk9H8EU",
+   "url": "https://www.tiktok.com/t/ZPNk9H8EU/",
+   "sent": "2026-11-24T01:26:59Z",
+   "note": "Estate planning on TikTok",
+   "creator": "dee728926",
+   "summary": "A list of ways to avoid probate: transfer-on-death deeds, payable-on-death bank accounts, named beneficiaries, small estate affidavits, and not adding kids as co-owners. Rules vary by state, so check Ohio's before acting on any of it.",
+   "topic": "other"
+  },
+  {
+   "id": "ZTPqgyoHC",
+   "url": "https://www.tiktok.com/t/ZTPqgyoHC/",
+   "sent": "2026-11-23T19:03:18Z",
+   "note": "nicksaraevfans on TikTok",
+   "creator": "nicksaraevfans",
+   "summary": "A 30-minute workshop from an Anthropic engineer who runs a team of 65+ self-improving Claude agents: a chief of staff agent on top, project management agents below, and small, focused tasks to keep each run cheap.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTP4EtqpP",
+   "url": "https://www.tiktok.com/t/ZTP4EtqpP/",
+   "sent": "2026-11-22T23:53:13Z",
+   "note": "code Tech Hub on TikTok",
+   "creator": "codetechdesigns",
+   "summary": "A slide roundup of essential VS Code extensions for developers, including Tailwind CSS IntelliSense for class autocomplete.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPNMCTu3u",
+   "url": "https://www.tiktok.com/t/ZPNMCTu3u/",
+   "sent": "2026-11-22T22:39:18Z",
+   "note": "Lecture on how to speak on TikTok",
+   "creator": "ruokexy",
+   "summary": "A slide post on Patrick Winston's MIT lecture \"How to Speak,\" which he gave every January for about 40 years, covering how to open, structure and present a talk. The caption is unrelated (a volcano eruption).",
+   "topic": "other"
+  },
   {
    "id": "ZTPXnCPoq",
    "url": "https://www.tiktok.com/t/ZTPXnCPoq/",
