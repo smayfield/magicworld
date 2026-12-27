@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:59:37Z",
+ "updated": "2026-12-27T01:18:51Z",
  "removed": [
   "ZPL39yXFG",
   "ZTPJo9t6F",
@@ -36,7 +36,10 @@
   "ZPR3j6JDc",
   "ZPR7a2vjH",
   "ZPR7amnAB",
-  "ZT8jsT8nF"
+  "ZT8jsT8nF",
+  "ZTkhSM54f",
+  "ZTkhSApQQ",
+  "ZTP9UyJPA"
  ],
  "videos": [
   {
@@ -702,7 +705,7 @@
    "sent": "2026-11-22T13:11:00Z",
    "note": "",
    "creator": "aicreatorbase",
-   "summary": "A clip of the creator of Claude Code showing how he recommends using it, pitched at anyone who codes with AI.",
+   "summary": "Boris Cherny, who created Claude Code at Anthropic, gives a practical talk on using it, starting with installing it on your laptop so you can follow along.",
    "topic": "ai"
   },
   {
@@ -720,7 +723,7 @@
    "sent": "2026-11-21T04:59:23Z",
    "note": "Orca",
    "creator": "imjonathanacuna",
-   "summary": "A 60-second setup for Orca: in its settings, turn on \"YOLO\" agents, then enable Claude, Codex and Grok.",
+   "summary": "A first-time setup walkthrough for Orca, a workspace for running several AI coding agents. In its settings, turn on \"YOLO\" agents, then enable Claude, Codex and Grok. YOLO mode skips approval prompts, so use it with care.",
    "topic": "ai"
   },
   {
@@ -729,7 +732,7 @@
    "sent": "2026-11-20T12:50:37Z",
    "note": "laeshaai on TikTok",
    "creator": "laeshaai",
-   "summary": "A post from laeshaai. The caption only asks \"Yay or nay?\", so watch it to see what it's about.",
+   "summary": "Free LLM API, a GitHub project that connects Claude Code to 600+ free AI models. The creator tests it by building an insurance dashboard and couldn't confirm the claim of 7 billion free tokens a month.",
    "topic": "ai"
   },
   {
@@ -738,7 +741,7 @@
    "sent": "2026-11-20T07:45:43Z",
    "note": "bob.curtis.creator on TikTok",
    "creator": "bob.curtis.creator",
-   "summary": "FindSkills by Vercel, which matches the right Claude Code skills to your project so you don't have to read every README.",
+   "summary": "FindSkills from Vercel: install one skill, then ask Claude Code whether there's a good skill for your task, and it searches the thousands on GitHub and returns a match.",
    "topic": "ai"
   },
   {
@@ -747,7 +750,7 @@
    "sent": "2026-11-20T07:35:28Z",
    "note": "halluqinate on TikTok",
    "creator": "halluqinate",
-   "summary": "An argument that VS Code is fading as AI coding agents take over.",
+   "summary": "Why VS Code struggles once you're managing several AI agents, with too many tabs and approvals left waiting. The suggested replacement is an agent-first workspace like Warp or Orca, which shows every project and agent in one place.",
    "topic": "ai"
   },
   {
@@ -756,7 +759,7 @@
    "sent": "2026-11-20T07:30:25Z",
    "note": "Agents",
    "creator": "saminyasar123",
-   "summary": "You noted this as \"Agents.\" The caption only offers an \"ECC\" resource by Instagram DM, likely the same 63-agent repo as an earlier post.",
+   "summary": "ECC, a free GitHub repo with 63 agents and 249 skills for Claude Code, Cursor or Codex. It can plan a feature, write it, look for security weaknesses in your app and keep testing until coverage reaches 80%.",
    "topic": "ai"
   },
   {
@@ -766,15 +769,6 @@
    "note": "Agent course",
    "creator": "nsaraev.archive",
    "summary": "Andrew Ng's free course on building AI agents from scratch, in five chapters: how agents work, agentic design patterns, practical tips, self-improving loops and multi-agent systems.",
-   "topic": "ai"
-  },
-  {
-   "id": "ZTP9UyJPA",
-   "url": "https://www.tiktok.com/t/ZTP9UyJPA/",
-   "sent": "2026-11-20T05:37:27Z",
-   "note": "thehatgpt on TikTok",
-   "creator": "thehatgpt",
-   "summary": "Five free Claude skills for marketing, human-sounding writing, UI design, video and using fewer tokens so you hit limits less often.",
    "topic": "ai"
   },
   {
@@ -801,7 +795,7 @@
    "sent": "2026-11-19T22:44:03Z",
    "note": "Ben Gusberg on TikTok",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on a Claude update. The caption doesn't say which.",
+   "summary": "Ponytail 5.3, a free Claude skill that looks for the laziest solution that works. The new version is said to make Claude 41% faster and 26% cheaper while writing half as much code.",
    "topic": "ai"
   },
   {
@@ -819,7 +813,7 @@
    "sent": "2026-11-19T04:34:49Z",
    "note": "Open Jarvis",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg shows an AI assistant you noted as \"Open Jarvis.\" The caption only says \"Time to join the Avengers,\" so watch it to see which tool it is.",
+   "summary": "OpenJarvis, a free personal AI assistant from Stanford researchers that runs on your own computer. It connects to your apps, gives a morning briefing and can talk with you by voice.",
    "topic": "ai"
   },
   {
@@ -828,7 +822,7 @@
    "sent": "2026-11-19T04:20:17Z",
    "note": "Ben Gusberg on TikTok",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg recommends something to watch for founders using Claude. The caption doesn't say what, so this one needs a look.",
+   "summary": "Three videos Ben Gusberg recommends on making money with AI, including Sabrina Ramonov's nine AI businesses and Greg Isenberg's 13 businesses for the age of AI.",
    "topic": "ai"
   },
   {
@@ -846,7 +840,7 @@
    "sent": "2026-11-18T20:54:13Z",
    "note": "Agents",
    "creator": "jp.middleton",
-   "summary": "You noted this as \"Agents.\" The caption only offers a \"SWARM\" resource by Instagram DM, so it is likely about running a swarm of agents, but the video itself will tell you.",
+   "summary": "Ruflo (formerly Claude Flow), which runs 60 specialist agents with shared memory for planning, coding, testing and security, and sends each task to a suitable model to save money.",
    "topic": "ai"
   },
   {
@@ -855,7 +849,7 @@
    "sent": "2026-11-18T18:40:30Z",
    "note": "Faster ci",
    "creator": "of1ai",
-   "summary": "You noted this as \"Faster ci.\" It's a 3-minute video from James (@of1ai) with no caption, so I can't tell more than your note.",
+   "summary": "James (@of1ai) suggests reading an Anthropic paper on going from 2,500 to 30,000 pull requests a day, then giving it to your own AI to apply whatever fits your workflow.",
    "topic": "ai"
   },
   {
@@ -873,7 +867,7 @@
    "sent": "2026-11-18T04:22:00Z",
    "note": "ai.field.notes on TikTok",
    "creator": "ai.field.notes",
-   "summary": "The creator let Claude build whatever it wanted overnight and got something useful they wouldn't have thought of. They suggest making a daily \"Claude picks the task\" habit.",
+   "summary": "A painting company owner let Claude choose its own overnight project. A \"chief of staff\" agent hands work to his other agents, and it built something useful he wouldn't have thought of, so he may make it a daily habit.",
    "topic": "ai"
   },
   {
@@ -882,7 +876,7 @@
    "sent": "2026-11-16T12:46:30Z",
    "note": "fksabdieldanni on TikTok",
    "creator": "fksabdieldanni",
-   "summary": "Part 1 of a roundup of the six best GitHub repos for Claude, picked from 100+ the creator tried.",
+   "summary": "Part 1 of a roundup of the best GitHub repos for Claude, picked from 100+ the creator tried: what problem each one solves and how to use it for paid client work.",
    "topic": "ai"
   },
   {
@@ -918,7 +912,7 @@
    "sent": "2026-11-14T14:31:47Z",
    "note": "Yasir Ali | AI Engineer on TikTok",
    "creator": "yasir_ai",
-   "summary": "Yasir Ali on an AI agent GitHub repo. The caption is only hashtags, so watch it for the repo name.",
+   "summary": "A slide post from Yasir Ali on a GitHub repo of AI agents. The slides name it; the caption is only hashtags.",
    "topic": "ai"
   },
   {
@@ -972,7 +966,7 @@
    "sent": "2026-11-14T14:05:32Z",
    "note": "Devin | The AI Coach on TikTok",
    "creator": "devinkarpes",
-   "summary": "Devin Karpes on using Claude for meetings, with a guide offered if you comment \"MEETINGS.\"",
+   "summary": "Claude meetings: Claude joins a call like a teammate, answers when you say its name or type in chat, and can write a doc of the agreed plan while the call is still going.",
    "topic": "ai"
   },
   {
@@ -981,7 +975,7 @@
    "sent": "2026-11-14T12:28:36Z",
    "note": "Vanessa | Coordination AI on TikTok",
    "creator": "vanessameyersweden",
-   "summary": "Vanessa Meyer argues AI doesn't help a team that can't make decisions, and that guiding a group through the messy middle of a decision is the real bottleneck.",
+   "summary": "Vanessa Meyer argues that making things now costs less than coordinating people, so slow group decisions are the real bottleneck in companies using AI. She founded a platform for human coordination.",
    "topic": "ai"
   },
   {
@@ -990,7 +984,7 @@
    "sent": "2026-11-10T03:48:22Z",
    "note": "Mini megatron",
    "creator": "yousef9999ih",
-   "summary": "No caption. You noted it as \"Mini megatron,\" likely a small Transformers build.",
+   "summary": "A slide tutorial for building a mini LEGO Megatron in his G1 Transformers look.",
    "topic": "other"
   },
   {
@@ -999,7 +993,7 @@
    "sent": "2026-11-10T03:32:16Z",
    "note": "Mini soundwave",
    "creator": "yousef9999ih",
-   "summary": "No caption. You noted it as \"Mini soundwave,\" a companion to the Mini Megatron post.",
+   "summary": "A slide tutorial for building a mini LEGO Transformers Soundwave, a companion to the Mini Megatron post.",
    "topic": "other"
   },
   {
@@ -1017,7 +1011,7 @@
    "sent": "2026-11-06T23:11:43Z",
    "note": "Pamela Rice on TikTok",
    "creator": "pamela.rice71",
-   "summary": "A prompting trick borrowed from aerospace manuals (ASD-STE100 Simplified Technical English) that forces plain, controlled language for clearer AI output.",
+   "summary": "Four ways to get clearer AI output, credited to Andrej Karpathy: ask for ASD-STE100 (the plain English of aerospace manuals), diagrams, web pages, and explainer videos instead of long text.",
    "topic": "ai"
   },
   {
@@ -1044,7 +1038,7 @@
    "sent": "2026-11-04T03:28:42Z",
    "note": "Emma 🍎 on TikTok",
    "creator": "emmatalkingfin",
-   "summary": "A post from Emma (@emmatalkingfin) with no caption, so I can't tell what it covers.",
+   "summary": "A slide post from Emma about Jellyfin, the free home media server.",
    "topic": "other"
   },
   {
@@ -1053,7 +1047,7 @@
    "sent": "2026-11-04T02:14:25Z",
    "note": "Hamidullah Khan, PhD on TikTok",
    "creator": "iamkhanphd",
-   "summary": "A post from Hamidullah Khan, PhD. No caption, so I can't tell what it covers.",
+   "summary": "A slide post from Hamidullah Khan, PhD, with Claude prompts for retirement planning.",
    "topic": "other"
   },
   {
@@ -1062,7 +1056,7 @@
    "sent": "2026-11-03T02:09:24Z",
    "note": "Bashi Smith on TikTok",
    "creator": "bashifuirkashi",
-   "summary": "A roadmap for software engineers moving into AI engineering roles: start with the ML math section of an AI Engineering Hub, then work through projects to build proof.",
+   "summary": "AI Engineering Hub, a repo of tutorials and projects for software engineers moving into AI. The advice is to start with the ML math section, aim to understand the ideas rather than memorize them, then build projects as proof.",
    "topic": "ai"
   },
   {
@@ -1071,7 +1065,7 @@
    "sent": "2026-10-31T20:45:01Z",
    "note": "AI Slacker on TikTok",
    "creator": "ai_slacker",
-   "summary": "A post from AI Slacker with no caption, so I can't tell what it covers.",
+   "summary": "Slides from AI Slacker with six Claude prompts for learning a subject in a structured way.",
    "topic": "ai"
   },
   {
@@ -1080,7 +1074,7 @@
    "sent": "2026-10-31T18:58:15Z",
    "note": "Premortem",
    "creator": "ai_slacker",
-   "summary": "You noted this as \"Premortem.\" It's from AI Slacker with no caption, likely a prompt that has AI imagine how a plan fails before you start.",
+   "summary": "Slides from AI Slacker on the \"premortem\" prompt: have AI assume your plan has already failed and explain why, before you start.",
    "topic": "ai"
   },
   {
@@ -1089,7 +1083,7 @@
    "sent": "2026-10-31T17:17:19Z",
    "note": "Agents",
    "creator": "bashifuirkashi",
-   "summary": "A pitch for learning AI agents in a week, with a roadmap and a paid community offered by comment.",
+   "summary": "A one-week plan for learning AI agents using free material: IBM's explainer videos on agents and multi-agent systems, Hugging Face's agents course, 20 agent design patterns and a DeepLearning.AI course.",
    "topic": "ai"
   },
   {
@@ -1098,7 +1092,7 @@
    "sent": "2026-10-29T01:20:16Z",
    "note": "Nathan Hodgson on TikTok",
    "creator": "nathanhodgson.ai",
-   "summary": "Nathan Hodgson tries Polsia, an AI tool that claims to build and run a company for you.",
+   "summary": "Polsia, an AI tool that builds a company from your description, with agents finding leads, making marketing material and developing the product. The income claims come from users and the founder.",
    "topic": "ai"
   },
   {
@@ -1107,7 +1101,7 @@
    "sent": "2026-10-28T22:38:23Z",
    "note": "v on TikTok",
    "creator": "martiendejong_dev",
-   "summary": "A post from a developer (@martiendejong_dev) with no caption, so I can't tell what it covers.",
+   "summary": "A slide post of ChatGPT prompts for making $10,000 a month. The title is clickbait (\"7 black-listed prompts\"), so expect little.",
    "topic": "ai"
   },
   {
@@ -1134,7 +1128,7 @@
    "sent": "2026-10-28T14:15:38Z",
    "note": "Claude job hunter",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on using Claude in a job search, which you noted as \"Claude job hunter.\"",
+   "summary": "Career Ops, a free, open-source job search agent for Claude. It scans job boards, scores listings out of five, writes tailored resumes and cover letters, and helps with interview prep.",
    "topic": "ai"
   },
   {
@@ -1143,7 +1137,7 @@
    "sent": "2026-10-27T23:38:54Z",
    "note": "Claude advisor",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on a Claude feature he says most people don't know about, which you noted as \"Claude advisor.\"",
+   "summary": "Claude Code's built-in advisor feature: a cheaper model like Sonnet does the everyday work and calls on a stronger one like Opus only when needed, so your limit lasts longer.",
    "topic": "ai"
   },
   {
@@ -1152,7 +1146,7 @@
    "sent": "2026-10-27T23:36:46Z",
    "note": "YouTube video open montage",
    "creator": "duncanrogoff",
-   "summary": "OpenMontage, an open-source system that uses an AI coding assistant to turn one idea into a finished video: research, script, visuals, narration, editing and rendering.",
+   "summary": "OpenMontage, a free, open-source tool that runs inside Claude Code and turns one topic into a finished YouTube video: research, script, B-roll, voice-over and editing. It needs a paid Claude account, and better voices cost extra.",
    "topic": "ai"
   },
   {
@@ -1170,7 +1164,7 @@
    "sent": "2026-10-25T21:17:57Z",
    "note": "Its AI Guide on TikTok",
    "creator": "itsaiguide",
-   "summary": "A post from Its AI Guide with no caption, so I can't tell what it covers.",
+   "summary": "A slide post from Its AI Guide on building a YouTube channel like a media business.",
    "topic": "ai"
   },
   {
@@ -1179,7 +1173,7 @@
    "sent": "2026-10-25T20:12:23Z",
    "note": "Faceless YouTube",
    "creator": "adamdelduca",
-   "summary": "Claude prompts for starting a faceless YouTube channel: find low-competition niches, then topics and scripts.",
+   "summary": "Slides of Claude prompts for faceless YouTube channels: finding low-competition niches, then topics and scripts.",
    "topic": "other"
   },
   {
@@ -1206,7 +1200,7 @@
    "sent": "2026-10-23T19:28:38Z",
    "note": "Adam Del Duca on TikTok",
    "creator": "adamdelduca",
-   "summary": "Adam Del Duca, likely on faceless YouTube channels like his other posts. No caption, so I can't tell for sure.",
+   "summary": "Slides on setting up a YouTube channel and scaling it to $5,000 a month in three months. That figure is the creator's claim.",
    "topic": "other"
   },
   {
@@ -1224,7 +1218,7 @@
    "sent": "2026-10-23T18:26:24Z",
    "note": "Claude startup program $1000",
    "creator": "ai.with.andrew",
-   "summary": "Anthropic's Claude Startups Program, said to offer $1,000 in API credits and free subscriptions for startups. Check Anthropic's own page for the current terms.",
+   "summary": "How to apply for Anthropic's Claude Startups program, said to include $1,000 in API credits and five free Max subscriptions for a year. You need a business email and company details. Check Anthropic's page for current terms.",
    "topic": "ai"
   },
   {
@@ -1233,7 +1227,7 @@
    "sent": "2026-10-23T00:59:57Z",
    "note": "Its AI Guide on TikTok",
    "creator": "itsaiguide",
-   "summary": "A post from Its AI Guide with no caption, so I can't tell what it covers.",
+   "summary": "A slide post from Its AI Guide on using Claude as a student or professional.",
    "topic": "ai"
   },
   {
@@ -1260,7 +1254,7 @@
    "sent": "2026-10-22T01:30:07Z",
    "note": "Ben Gusberg on TikTok",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg with what he calls easy, actionable AI lessons. The caption doesn't name the topic.",
+   "summary": "AI Engineering from Scratch, a free site with 500+ lessons on software and AI engineering where you build and deploy real apps as you learn. It also points you to AI certifications.",
    "topic": "ai"
   },
   {
@@ -1269,7 +1263,7 @@
    "sent": "2026-10-22T01:18:12Z",
    "note": "Ben Gusberg on TikTok",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on an AI tool you hand a problem to solve. The caption doesn't name the tool.",
+   "summary": "Using first-principles thinking with Claude: list your assumptions, break the problem down to basic truths, then rebuild the solution from there.",
    "topic": "ai"
   },
   {
@@ -1278,7 +1272,7 @@
    "sent": "2026-10-11T18:08:29Z",
    "note": "your.aimentor on TikTok",
    "creator": "your.aimentor",
-   "summary": "A post from your.aimentor with no caption, so I can't tell what it covers.",
+   "summary": "Slides on five GitHub repos that together gained 30,000 stars in a week. That was at the time of posting.",
    "topic": "ai"
   },
   {
@@ -1323,7 +1317,7 @@
    "sent": "2026-10-10T01:28:37Z",
    "note": "nateherkai on TikTok",
    "creator": "nateherkai",
-   "summary": "Nate Herk on a frontend resource offered by Instagram DM. The caption doesn't say what it is.",
+   "summary": "Five free tools to make Claude a better web designer, including Taste (design rules), Impeccable (a design system with a live editor), Playwright CLI (tests your site in real browsers) and Awesome Design.",
    "topic": "ai"
   },
   {
@@ -1350,7 +1344,7 @@
    "sent": "2026-10-09T11:58:54Z",
    "note": "Evelyn Xu on TikTok",
    "creator": "evelynxu87",
-   "summary": "Ten ChatGPT \"secret codes\" for better answers.",
+   "summary": "Ten ChatGPT prompt \"codes,\" such as /human for natural writing, /redteam to attack your idea and /meta to think about the question before answering. These are prompting habits, not official commands.",
    "topic": "ai"
   },
   {
@@ -1359,7 +1353,7 @@
    "sent": "2026-10-07T20:44:26Z",
    "note": "Ecc",
    "creator": "kayvon.ai",
-   "summary": "A free GitHub repo with 63 AI agents and 249 skills, including one that red-teams its own code, said to have about 240,000 stars. You noted it as \"Ecc.\"",
+   "summary": "ECC, a free GitHub plugin with 63 agents and 249 skills, including one that attacks its own code to find weaknesses. It shows how to install it from the plugin marketplace in Claude Code, Cursor or Codex.",
    "topic": "ai"
   },
   {
@@ -1368,7 +1362,7 @@
    "sent": "2026-10-05T22:07:41Z",
    "note": "Ben Gusberg on TikTok",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on using Claude for LinkedIn.",
+   "summary": "LinkedIn Agent Skill, a free set of 12 Claude skills that improve your profile, draft posts from 21 hook formats, and write comments and replies. LinkedIn restricts automation, so be careful letting it act on its own.",
    "topic": "ai"
   },
   {
@@ -1386,7 +1380,7 @@
    "sent": "2026-10-04T16:36:03Z",
    "note": "Claude mcp",
    "creator": "ericsocal",
-   "summary": "Five must-have MCP servers for Claude.",
+   "summary": "Five MCP servers for Claude Code, including Perplexity (live web search), Playwright (browser control), Firecrawl (pulls a site into your chat) and Glif (image and video models).",
    "topic": "ai"
   },
   {
@@ -1395,7 +1389,7 @@
    "sent": "2026-10-04T12:53:55Z",
    "note": "Claude code front end design",
    "creator": "ai.honeycove",
-   "summary": "Five Claude Code plugins for front-end design that audit UI code, generate design systems, turn images into code and catch errors before deploying.",
+   "summary": "Five Claude Code plugins for front-end design, including Taste Skill (premium design references), Web Design Guidelines (checks code against Vercel's rules) and Awesome Design (ready-made design systems).",
    "topic": "ai"
   },
   {
@@ -1404,7 +1398,7 @@
    "sent": "2026-10-03T01:22:02Z",
    "note": "Install these",
    "creator": "laurenfox.ai",
-   "summary": "Four Claude skills the creator says to install for vibe coding.",
+   "summary": "Four free Claude Code add-ons that stretch your limits: Ponytail (writes less code), OmniRoute (switches to free models at your limit), Graphify (maps your project so files aren't re-read) and Agent Skills (24 skills from a Google engineer).",
    "topic": "ai"
   },
   {
@@ -1413,7 +1407,7 @@
    "sent": "2026-10-02T01:08:18Z",
    "note": "Claude design skills",
    "creator": "codenameposhan",
-   "summary": "A front-end design setup for Claude Code that costs more tokens but gives much better-looking interfaces, with the full workflow walked through.",
+   "summary": "A front-end design setup for Claude Code for real products, not quick prototypes. It layers several tools, starting with Impeccable for design standards. It costs more tokens but gives much better-looking interfaces.",
    "topic": "ai"
   },
   {
@@ -1422,7 +1416,7 @@
    "sent": "2026-10-02T00:40:53Z",
    "note": "Find skills",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on a way to find Claude skills, which you noted as \"Find skills.\" The caption doesn't name it.",
+   "summary": "Find Skills from Vercel's developers: install it once and Claude searches for and adds the skills it needs for whatever you're doing. Said to have 3.6 million installs.",
    "topic": "ai"
   },
   {
@@ -1431,7 +1425,7 @@
    "sent": "2026-10-01T01:11:20Z",
    "note": "AI Slacker on TikTok",
    "creator": "ai_slacker",
-   "summary": "A post from AI Slacker with no caption, so I can't tell what it covers.",
+   "summary": "Slides of Claude prompts for coding: architecture, debugging, security and optimization.",
    "topic": "ai"
   },
   {
@@ -1440,7 +1434,7 @@
    "sent": "2026-09-27T19:29:48Z",
    "note": "Braydon Carter on TikTok",
    "creator": "carter.braydon",
-   "summary": "Seven AI educators worth following for practical AI skills.",
+   "summary": "Seven YouTube channels for learning AI, including Sabrina Ramonov, Jack Roberts (agents and websites), Nate Herk (Claude and n8n automations), Chase AI and Dan Martell (business ideas).",
    "topic": "ai"
   },
   {
@@ -1449,7 +1443,7 @@
    "sent": "2026-09-27T17:45:09Z",
    "note": "AI that airs stuff to make money or dies",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on an AI agent that has to earn money to stay alive, as your note describes.",
+   "summary": "Automaton, a free AI agent that has to earn money to keep running and copies itself if it does well. It builds apps and sells services without human approval, so think hard before giving it access to anything.",
    "topic": "ai"
   },
   {
@@ -1458,7 +1452,7 @@
    "sent": "2026-09-27T16:21:52Z",
    "note": "Voice box.  Free version of whisper flow",
    "creator": "nathanhodgson.ai",
-   "summary": "Voicebox, a free local alternative to Wispr Flow that clones your voice and types your dictation into any app.",
+   "summary": "Voicebox, a free local alternative to Wispr Flow. Hold a key and talk to type in any app, or clone your voice from a few seconds of audio. It works in 23 languages and has an MCP server so your agents can speak.",
    "topic": "ai"
   },
   {
@@ -1467,7 +1461,7 @@
    "sent": "2026-09-27T02:45:42Z",
    "note": "Claude cert",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on a Claude certification to add to your resume.",
+   "summary": "The Claude Certified Architect certification, which covers designing AI systems and agent workflows. Anthropic offers free prep materials, and it's harder than a basic AI certificate.",
    "topic": "ai"
   },
   {
@@ -1476,7 +1470,7 @@
    "sent": "2026-09-27T01:41:20Z",
    "note": "Minto pyramid principle",
    "creator": "bengusberg",
-   "summary": "Using Claude with McKinsey's Minto pyramid principle (answer first, then supporting points) to make your writing sound polished.",
+   "summary": "Teaching Claude McKinsey's Minto pyramid principle: start with the conclusion, give three reasons, then the supporting evidence.",
    "topic": "ai"
   },
   {
@@ -1485,7 +1479,7 @@
    "sent": "2026-09-27T00:45:29Z",
    "note": "Free AI api keys",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on getting free AI API keys, apparently through NVIDIA based on the hashtags.",
+   "summary": "NVIDIA is giving free API access to 99 AI models, including DeepSeek, GLM and OpenAI's open models. Pick a model, generate a key and drop it into Claude Code or Codex.",
    "topic": "ai"
   },
   {
@@ -1494,7 +1488,7 @@
    "sent": "2026-09-27T00:43:43Z",
    "note": "Claude apply to jobs",
    "creator": "milesreevesai",
-   "summary": "Using Claude to tailor your resume, match jobs and apply, with a claim of 100 applications and 10 interviews in days.",
+   "summary": "Step-by-step prompts for a Claude job search: list the 20 titles you fit and their resume keywords, build a master resume, then have it find matches on LinkedIn and Indeed, score them and apply.",
    "topic": "ai"
   },
   {
@@ -1503,7 +1497,7 @@
    "sent": "2026-09-23T21:07:19Z",
    "note": "Jarvis",
    "creator": "kevinfremon",
-   "summary": "Where to start building your own \"Jarvis\" AI agent with Claude Code: the one first move the creator recommends.",
+   "summary": "Kevin Fremon, who is building a Jarvis-style agent called Trillion, on where to start with your own. He contrasts a personal, local agent with one made for the public.",
    "topic": "ai"
   },
   {
@@ -1530,7 +1524,7 @@
    "sent": "2026-09-12T00:59:53Z",
    "note": "Car parts",
    "creator": "pina.garage",
-   "summary": "A post from Pina Garage that you noted as \"Car parts.\" No caption, so I can't tell more.",
+   "summary": "Slides from Pina Garage on five websites for buying car parts.",
    "topic": "other"
   },
   {
@@ -1539,7 +1533,7 @@
    "sent": "2026-09-05T21:34:08Z",
    "note": "AI memory",
    "creator": "jaredrhod",
-   "summary": "Building an \"AI memory vault\" with Claude Code and Obsidian so an agent keeps and maintains long-term notes on its own.",
+   "summary": "Building an \"AI memory vault\" with Claude Code and Obsidian so your agent keeps long-term notes and maintains them itself. The creator gives you one command that has the agent do the setup, in about 5 to 10 minutes.",
    "topic": "ai"
   },
   {
@@ -1548,7 +1542,7 @@
    "sent": "2026-08-29T16:37:45Z",
    "note": "Grubby Garry on TikTok",
    "creator": "countrycleanss",
-   "summary": "A cleaning tips post from Country Clean. The caption is only hashtags.",
+   "summary": "A trick for sticky kitchen cabinets: scrub off hardened grease with a paste of baking soda, Dawn and warm water instead of paying to have them refaced.",
    "topic": "other"
   },
   {
@@ -1557,7 +1551,7 @@
    "sent": "2026-08-26T12:56:43Z",
    "note": "Ben Gusberg on TikTok",
    "creator": "bengusberg",
-   "summary": "Ben Gusberg on letting Claude learn a skill for you instead of teaching yourself.",
+   "summary": "A Claude skill that gives it transcripts of YouTube videos, so you can drop in a link and have Claude learn the method and turn it into a skill.",
    "topic": "ai"
   },
   {
@@ -1566,7 +1560,7 @@
    "sent": "2026-08-26T12:50:40Z",
    "note": "glub on TikTok",
    "creator": "misstryingtomoveon",
-   "summary": "A philosophy video on free will and creating yourself.",
+   "summary": "A philosophy video on free will that uses The Sims and Plato's Cave to ask how free a choice can be if you didn't choose your own traits or what you're able to see.",
    "topic": "other"
   },
   {
@@ -1584,7 +1578,7 @@
    "sent": "2026-08-18T10:54:58Z",
    "note": "Second brain",
    "creator": "pro.glitch",
-   "summary": "Building a \"second brain\" as plain folders and files on a hard drive, so any AI can read it and you're not locked into one app.",
+   "summary": "Building a \"second brain\" as plain folders and files on your own drive, including a raw folder for your notes and meetings, so any AI can read it and you're never locked into one app.",
    "topic": "ai"
   },
   {
@@ -1593,7 +1587,7 @@
    "sent": "2026-08-14T02:35:30Z",
    "note": "CarterPerez-dev on TikTok",
    "creator": "certgames.com",
-   "summary": "Three open-source intelligence (OSINT) tools for cybersecurity research.",
+   "summary": "Three open-source investigation tools: one finds accounts linked to an email address, one crawls connected dark web sites into a searchable file, and one runs about 20 kinds of lookup from the terminal.",
    "topic": "other"
   },
   {
@@ -1602,7 +1596,7 @@
    "sent": "2026-08-11T20:39:48Z",
    "note": "Michael TV on TikTok",
    "creator": "michael.tv.ai",
-   "summary": "A spoof AI-made horror movie trailer, \"The Sin-namon Rolls (1981).\"",
+   "summary": "A spoof AI-made horror trailer, \"The Sin-namon Rolls (1981),\" about carnivorous cinnamon rolls.",
    "topic": "other"
   },
   {
@@ -1611,7 +1605,7 @@
    "sent": "2026-08-11T20:42:32Z",
    "note": "Michael TV on TikTok",
    "creator": "michael.tv.ai",
-   "summary": "A spoof AI-made horror movie trailer, \"Shark Cat (1974).\"",
+   "summary": "A spoof AI-made horror trailer, \"Shark Cat (1974),\" about a creature that comes ashore looking for love.",
    "topic": "other"
   },
   {
@@ -1620,7 +1614,7 @@
    "sent": "2026-08-11T21:24:35Z",
    "note": "Michael TV on TikTok",
    "creator": "michael.tv.videos",
-   "summary": "A spoof AI-made horror movie trailer, \"Shark Kittens (1985).\"",
+   "summary": "A spoof AI-made horror trailer, \"Shark Kittens (1985),\" the sequel where the beach has a new litter.",
    "topic": "other"
   },
   {
@@ -1629,7 +1623,7 @@
    "sent": "2026-08-10T00:16:23Z",
    "note": "Claude prompts",
    "creator": "",
-   "summary": "A free official Claude Code prompt library from Anthropic. Check Anthropic's own docs to confirm what it is.",
+   "summary": "Anthropic's free official Claude Code prompt library and the habits behind it: reusable slash commands, plan mode (Shift+Tab) before coding, and a CLAUDE.md file so it learns your conventions.",
    "topic": "ai"
   },
   {
@@ -1638,7 +1632,7 @@
    "sent": "2026-08-09T01:06:43Z",
    "note": "Lego mini tomcat",
    "creator": "",
-   "summary": "No caption. You noted it as a mini LEGO Tomcat build.",
+   "summary": "A 3D animation of a tiny digital LEGO F/A-18 Hornet. You noted it as a mini Tomcat, but the caption says Hornet.",
    "topic": "other"
   },
   {
@@ -1647,7 +1641,7 @@
    "sent": "2026-08-08T14:14:25Z",
    "note": "Litotes and irony",
    "creator": "rich_kuo1",
-   "summary": "Why AI models lean on litotes (\"not bad,\" \"not uncommon\"): their training data favors hedged, balanced phrasing.",
+   "summary": "A one-line rule for clearer AI writing: \"Don't speak in litotes, and don't use irony.\" It targets the \"it's not this, it's that\" style, which the creator puts down to training data that favors hedged phrasing.",
    "topic": "ai"
   },
   {
@@ -1656,7 +1650,7 @@
    "sent": "2026-08-08T14:12:45Z",
    "note": "Git explained",
    "creator": "",
-   "summary": "An explainer on how Git works that the creator wishes they'd seen earlier.",
+   "summary": "How Git works inside: the hidden .git folder is a key-value store that files content under its own hash, and most of Git's behavior follows from that.",
    "topic": "ai"
   },
   {
@@ -1665,7 +1659,7 @@
    "sent": "2026-08-08T00:26:13Z",
    "note": "Hop earth",
    "creator": "ai.samaritan",
-   "summary": "A free browser driving game built on OpenStreetMap and real elevation data, so you can drive any real road on Earth, including to your own house, with friends.",
+   "summary": "Hop Earth, a free browser game by one indie developer that lets you drive any real road on Earth, including your own street. It builds the world from OpenStreetMap and real elevation data, and has multiplayer races.",
    "topic": "other"
   },
   {
@@ -1674,7 +1668,7 @@
    "sent": "2026-08-05T22:08:50Z",
    "note": "Customize windows",
    "creator": "unknown.tech",
-   "summary": "Making Windows 11 look like macOS with two free apps.",
+   "summary": "Making Windows 11 look like macOS 27 with two free apps, covering the theme, cursor, Start menu, File Explorer, icons, widgets, top bar and a Spotlight-style search.",
    "topic": "other"
   },
   {
@@ -1683,7 +1677,7 @@
    "sent": "2026-08-03T02:40:09Z",
    "note": "Adverbs",
    "creator": "tarphengsavath",
-   "summary": "An English grammar lesson on adverbs.",
+   "summary": "An English grammar lesson on adverbs for Lao speakers.",
    "topic": "other"
   },
   {
@@ -1692,7 +1686,7 @@
    "sent": "2026-08-02T03:57:05Z",
    "note": "Kmart subs",
    "creator": "",
-   "summary": "No caption. You noted it as \"Kmart subs.\"",
+   "summary": "A slide post on old-fashioned Kmart sub sandwiches.",
    "topic": "other"
   },
   {
@@ -1701,7 +1695,7 @@
    "sent": "2026-07-31T11:17:54Z",
    "note": "Xtine Cardenas on TikTok",
    "creator": "xtinefit",
-   "summary": "A mobility routine for lower back pain.",
+   "summary": "A lower back mobility routine: 15 glute bridges, a 60-second knees-to-chest hold, 10 90/90 hip switches, a 60-second couch stretch and 10 seated twists.",
    "topic": "other"
   },
   {
@@ -1719,7 +1713,7 @@
    "sent": "2026-07-21T03:05:26Z",
    "note": "pastward on TikTok",
    "creator": "",
-   "summary": "Toyota's poka-yoke \"mistake-proofing\" idea: redesign a process so a human error can't happen.",
+   "summary": "The story of poka-yoke, Shigeo Shingo's 1961 mistake-proofing idea at Toyota: parts only fit the right way, and machines won't start the next step if one was missed.",
    "topic": "other"
   },
   {
@@ -1746,7 +1740,7 @@
    "sent": "2026-07-09T02:41:42Z",
    "note": "masteringmachines on TikTok",
    "creator": "masteringmachines",
-   "summary": "A software engineering book the creator calls one of the best. The caption doesn't name it.",
+   "summary": "A recommendation for Designing Data-Intensive Applications, a standard software engineering book on building systems that scale and stay reliable.",
    "topic": "ai"
   },
   {
@@ -1755,7 +1749,7 @@
    "sent": "2026-07-04T16:27:30Z",
    "note": "Dr. Grant Elliott on TikTok",
    "creator": "",
-   "summary": "A post from Dr. Grant Elliott with no caption, so I can't tell what it covers.",
+   "summary": "Dr. Grant Elliott on easing disc-related back pain: gentle press-ups with your hips on the floor, then slow opposite arm and leg lowers for core control. See a doctor for severe or leg-related symptoms.",
    "topic": "other"
   },
   {
@@ -1773,7 +1767,7 @@
    "sent": "2026-07-04T15:38:55Z",
    "note": "agentic.james on TikTok",
    "creator": "agentic.james",
-   "summary": "Having your coding agent test your app end to end the way a person would use it.",
+   "summary": "Why unit and integration tests aren't enough for AI-written apps: have the agent use your app the way a person would, with Playwright CLI for browsers and computer-use tools for desktop.",
    "topic": "ai"
   },
   {
@@ -1782,7 +1776,7 @@
    "sent": "2026-07-02T12:31:33Z",
    "note": "essynotes✨ on TikTok",
    "creator": "essynotes",
-   "summary": "A 10-minute handwriting practice method for the lettering style you want.",
+   "summary": "A 10-minute daily handwriting practice: consistent basic strokes first, then the alphabet in the style you want.",
    "topic": "other"
   },
   {
@@ -1791,7 +1785,7 @@
    "sent": "2026-06-24T11:37:55Z",
    "note": "yogawithkatharine on TikTok",
    "creator": "",
-   "summary": "A yoga teacher's alternative to hip stretching.",
+   "summary": "Five movements a yoga teacher suggests for tight hips instead of forcing a stretch, starting with knee circles on your elbows.",
    "topic": "other"
   },
   {
@@ -1800,7 +1794,7 @@
    "sent": "2026-06-24T11:33:04Z",
    "note": "yogawithkatharine on TikTok",
    "creator": "yogawithkatharine",
-   "summary": "A mobility routine cut down to 10 exercises.",
+   "summary": "Ten mobility moves picked by a yoga teacher and a physical therapist: leg swings, knee circles, reverse lunges, hip hinges, folded cat-cow, low lunge twist, kneeling side lunges, wide squat twist, deep squat hold and squat rocks.",
    "topic": "other"
   },
   {
@@ -1809,7 +1803,7 @@
    "sent": "2026-06-23T00:36:19Z",
    "note": "House planner website",
    "creator": "",
-   "summary": "A website for designing your home in 3D.",
+   "summary": "A website for designing a home in 3D: set the room sizes, then add walls, doors, windows and furniture and preview it right away.",
    "topic": "other"
   },
   {
@@ -1818,7 +1812,7 @@
    "sent": "2026-06-22T23:40:20Z",
    "note": "iPhone reminder list",
    "creator": "",
-   "summary": "An iPhone trick using the Reminders app.",
+   "summary": "Turning an iPhone Home Screen page into an interactive daily checklist: make a Reminders list for each day, with the weekend combined, then add six Reminders widgets to one page.",
    "topic": "other"
   },
   {
@@ -1827,7 +1821,7 @@
    "sent": "2026-06-22T23:01:14Z",
    "note": "Song learning site",
    "creator": "setups_ai",
-   "summary": "A website that shows you how to play a song on guitar or piano.",
+   "summary": "A website where you search for a song and see how to play it on guitar or piano. It also finds songs with matching chord progressions.",
    "topic": "other"
   },
   {
@@ -1836,7 +1830,7 @@
    "sent": "2026-06-22T22:33:51Z",
    "note": "Car mods site",
    "creator": "setups_ai",
-   "summary": "A website for customizing almost any car in 3D.",
+   "summary": "A website for customizing cars in 3D, with thousands of models and options for body kits, spoilers and rims.",
    "topic": "other"
   },
   {
@@ -1845,7 +1839,7 @@
    "sent": "2026-06-22T22:25:03Z",
    "note": "Car repair info",
    "creator": "lucaswebq",
-   "summary": "A website with repair guides, owner's manuals and fuse diagrams for most cars.",
+   "summary": "A free site with owner's manuals, repair guides and fuse box diagrams for most cars, including what each fuse and relay does. No sign-up.",
    "topic": "other"
   },
   {
@@ -1854,7 +1848,7 @@
    "sent": "2026-06-22T22:20:50Z",
    "note": "Car repair simulator site",
    "creator": "setupspawn",
-   "summary": "A site for practicing car repairs in a simulator.",
+   "summary": "A site for practicing car repair in a simulator: jump-starting, using a multimeter or scope, running diagnostics and completing work orders.",
    "topic": "other"
   },
   {
@@ -1863,7 +1857,7 @@
    "sent": "2026-06-18T22:41:29Z",
    "note": "Steve on TikTok",
    "creator": "steve8708",
-   "summary": "/visual-plan, a skill that makes rich visual plans for Claude Code and Codex.",
+   "summary": "/visual-plan, a skill that turns Claude Code and Codex plans into visual pages built from reusable components, so you catch details that are easy to miss in a long markdown plan.",
    "topic": "ai"
   },
   {
@@ -1872,7 +1866,7 @@
    "sent": "2026-06-17T13:51:20Z",
    "note": "Etsy store so",
    "creator": "androoagi",
-   "summary": "A video on the best way to use AI agents, which you noted as \"Etsy store.\"",
+   "summary": "A setup where AI agents run a print-on-demand Etsy store. They base designs on products that sell well, and Printify handles printing and shipping.",
    "topic": "ai"
   },
   {
@@ -1881,7 +1875,7 @@
    "sent": "2026-06-17T01:32:05Z",
    "note": "Code base to kknowledge graph",
    "creator": "whitewhoadie",
-   "summary": "An open-source Claude Code plugin that turns any codebase into an interactive knowledge graph of files, functions, classes and dependencies.",
+   "summary": "Understand Anything, an open-source Claude Code plugin that maps every file, function, class and dependency in a project into an interactive graph you can explore.",
    "topic": "ai"
   },
   {
@@ -1890,7 +1884,7 @@
    "sent": "2026-06-17T01:19:53Z",
    "note": "Concrete repair",
    "creator": "sherpa.offroad",
-   "summary": "How to fix cracked concrete.",
+   "summary": "Patching small holes in a concrete driveway: brush on concrete bonding agent, fill with Quikrete, then smooth it with a sponge so it blends in.",
    "topic": "other"
   },
   {
@@ -1899,7 +1893,7 @@
    "sent": "2026-06-17T01:14:48Z",
    "note": "Its AI Guide on TikTok",
    "creator": "",
-   "summary": "A post from Its AI Guide with no caption, so I can't tell what it covers.",
+   "summary": "A slide post from Its AI Guide on Claude Code and prompt engineering, going by its hashtags. The caption says nothing more.",
    "topic": "ai"
   },
   {
@@ -1908,7 +1902,7 @@
    "sent": "2026-06-14T01:22:27Z",
    "note": "Humblemechanic on TikTok",
    "creator": "",
-   "summary": "Humble Mechanic on picking a borescope inspection camera: the right size and video quality, with a couple of picks.",
+   "summary": "Humble Mechanic on picking a borescope for car work: what to look for in size and video quality. He likes the DXZtoz, a phone-connected one with a tip that bends.",
    "topic": "other"
   },
   {
@@ -1917,7 +1911,7 @@
    "sent": "2026-06-04T00:48:33Z",
    "note": "Long: how use Claude",
    "creator": "sarutalksai",
-   "summary": "A long breakdown of how most people use Claude: context lost to CLAUDE.md before you type, automation workflows few people know, and daily task pipelines Anthropic engineers automated first.",
+   "summary": "A 45-minute talk by Daisy Hollman of the Claude Code team on going beyond the basics: customizing agents for real software engineering teams and codebases rather than one-off coding.",
    "topic": "ai"
   },
   {
@@ -1926,7 +1920,7 @@
    "sent": "2026-05-31T03:22:14Z",
    "note": "LinkedIn optimization",
    "creator": "dailyprompter",
-   "summary": "A post from Daily Prompter that you noted as \"LinkedIn optimization.\" No caption, so I can't tell more.",
+   "summary": "Slides from Daily Prompter with ChatGPT prompts for improving a LinkedIn profile, going by your note and the hashtags.",
    "topic": "ai"
   },
   {
@@ -1935,7 +1929,7 @@
    "sent": "2026-05-30T22:38:59Z",
    "note": "OpenJarvis",
    "creator": "",
-   "summary": "OpenJarvis, described as a Stanford project: a personal AI agent that runs on your own device, learns over time and keeps your data off the cloud.",
+   "summary": "OpenJarvis, from Stanford's Scaling Intelligence Lab: a free personal AI agent that runs on your own device, improves over time and keeps your data off the cloud. Install it from Claude Code or a terminal.",
    "topic": "ai"
   },
   {
@@ -1944,7 +1938,7 @@
    "sent": "2026-05-30T01:49:11Z",
    "note": "Fitim.AI on TikTok",
    "creator": "",
-   "summary": "Five AI tools Fitim.AI says multiply your output. The caption doesn't name them.",
+   "summary": "Five Claude Code plugins, including Anthropic's Skill Creator (builds and tests skills), GSD (splits a project into phases to avoid context rot) and the Supabase CLI for database work.",
    "topic": "ai"
   },
   {
@@ -1953,7 +1947,7 @@
    "sent": "2026-05-26T18:25:25Z",
    "note": "PMI requirement?",
    "creator": "",
-   "summary": "A money video you noted as \"PMI requirement?\", likely on private mortgage insurance. The caption is only a hashtag.",
+   "summary": "How to check whether you can drop private mortgage insurance. Lenders must cancel it automatically at 22% equity under the original schedule; to ask sooner, compare your loan balance with your home's value and contact your lender.",
    "topic": "other"
   },
   {
@@ -1962,7 +1956,7 @@
    "sent": "2026-05-25T22:42:21Z",
    "note": "Lidarr",
    "creator": "",
-   "summary": "Lidarr, the music manager in the \"arr\" home server stack.",
+   "summary": "Lidarr, the music manager in the \"arr\" home server stack. It organizes albums, fixes their metadata and can watch an artist for new releases.",
    "topic": "other"
   },
   {
@@ -1971,7 +1965,7 @@
    "sent": "2026-05-23T21:11:41Z",
    "note": "Snowflake IDs",
    "creator": "greghogg5",
-   "summary": "How Twitter's Snowflake IDs work: unique 64-bit IDs built from a timestamp, machine number and sequence, with no central coordinator.",
+   "summary": "How Twitter's 64-bit Snowflake IDs work: 41 bits for a timestamp, 10 for the machine and 12 for a sequence, which allows 4,096 IDs per machine every millisecond with no central coordinator.",
    "topic": "other"
   },
   {
@@ -1980,7 +1974,7 @@
    "sent": "2026-05-23T21:20:56Z",
    "note": "K8s",
    "creator": "",
-   "summary": "An explainer on what Kubernetes is.",
+   "summary": "A plain-English explainer on Kubernetes: what it adds on top of Docker and why it became the standard way to run and scale apps.",
    "topic": "other"
   },
   {
@@ -1989,7 +1983,7 @@
    "sent": "2026-05-19T01:39:06Z",
    "note": "Claude images",
    "creator": "",
-   "summary": "Connecting Claude to Higgsfield to make images.",
+   "summary": "Making images with Claude by adding Higgsfield as a custom connector in the desktop app, then asking for the picture in chat.",
    "topic": "ai"
   },
   {
@@ -2025,7 +2019,7 @@
    "sent": "2026-05-01T01:48:08Z",
    "note": "Foxy pho",
    "creator": "bethanylmorrison",
-   "summary": "Phoxy Pho, a pho restaurant in Toledo.",
+   "summary": "Phoxy Pho, a pho restaurant in Toledo, praised for its food, decor and strong Thai iced coffee. The reviewer's sister and brother-in-law own it.",
    "topic": "other"
   },
   {
@@ -2034,7 +2028,7 @@
    "sent": "2026-04-22T12:03:58Z",
    "note": "Its AI Guide on TikTok",
    "creator": "itsaiguide",
-   "summary": "A post from Its AI Guide with no caption, so I can't tell what it covers.",
+   "summary": "A slide post from Its AI Guide on using Claude for ghostwriting and book publishing, going by its hashtags.",
    "topic": "ai"
   },
   {
@@ -2052,7 +2046,7 @@
    "sent": "2026-04-19T12:53:49Z",
    "note": "Jules_horn on TikTok",
    "creator": "",
-   "summary": "A post from Jules Horn with no caption, so I can't tell what it covers.",
+   "summary": "A pitch for a daily lymphatic movement routine. It claims you can slim down in a week without dieting, which isn't something to rely on.",
    "topic": "other"
   },
   {
@@ -2061,7 +2055,7 @@
    "sent": "2026-04-19T12:30:41Z",
    "note": "Maven on TikTok",
    "creator": "",
-   "summary": "Maven shares a Claude Code setup to copy.",
+   "summary": "Turning Claude Code into an always-on personal agent: a SOUL.md file for your voice and preferences, a private Obsidian vault for memory, and connections to Gmail, Notion and your calendar.",
    "topic": "ai"
   },
   {
@@ -2079,7 +2073,7 @@
    "sent": "2026-04-19T02:10:42Z",
    "note": "DrRod on TikTok",
    "creator": "",
-   "summary": "A hip mobility routine from a physical therapist.",
+   "summary": "A hip mobility drill from a physical therapist: lie on your back with your legs up a wall and move your lower legs side to side while your pelvis stays still.",
    "topic": "other"
   },
   {
@@ -2088,7 +2082,7 @@
    "sent": "2026-04-19T01:41:44Z",
    "note": "myokinetix on TikTok",
    "creator": "myokinetix",
-   "summary": "A one-leg-raised stretch for tight hamstrings and calves that keeps the pelvis level.",
+   "summary": "A hamstring stretch with one leg up a wall and the other raised and lowered from the floor, which keeps the pelvis stable while you stretch.",
    "topic": "other"
   },
   {
@@ -2097,7 +2091,7 @@
    "sent": "2026-04-19T01:34:11Z",
    "note": "DrRod on TikTok",
    "creator": "",
-   "summary": "A physical therapist's move to release tight hips and lower back from sitting all day.",
+   "summary": "A physical therapist's stretch for people who sit all day: kneel with your knees near a wall, push your hips forward to touch it and reach back to hold your ankles.",
    "topic": "other"
   },
   {
@@ -2106,7 +2100,7 @@
    "sent": "2026-04-16T14:04:53Z",
    "note": "Brand Nat | AI Automation on TikTok",
    "creator": "",
-   "summary": "Brand Nat on what to know before you start using Claude Code.",
+   "summary": "Part 7 of Brand Nat's Claude Code tips for beginners: how its folders and files are laid out, from the global Claude folder down, before you touch skills, rules, commands or agents.",
    "topic": "ai"
   },
   {
@@ -2124,7 +2118,7 @@
    "sent": "2026-04-13T01:35:52Z",
    "note": "v on TikTok",
    "creator": "martiendejong_dev",
-   "summary": "A post from a developer (@martiendejong_dev) with no caption, so I can't tell what it covers.",
+   "summary": "A slide post on tools every developer should use to work faster.",
    "topic": "ai"
   },
   {
@@ -2133,7 +2127,7 @@
    "sent": "2026-04-11T22:28:07Z",
    "note": "NEXTPATH | AI | chatgpt on TikTok",
    "creator": "nextpath.ai",
-   "summary": "A post from NextPath AI with no caption, so I can't tell what it covers.",
+   "summary": "Slides from NextPath AI on using first-principles thinking with AI to make decisions.",
    "topic": "ai"
   },
   {
@@ -2151,7 +2145,7 @@
    "sent": "2026-04-11T16:01:59Z",
    "note": "agentic.james on TikTok",
    "creator": "",
-   "summary": "Every Claude Code feature in plain English: CLAUDE.md, MCP, slash commands, subagents, hooks and skills.",
+   "summary": "A \"feature iceberg\" of Claude Code in plain English: CLAUDE.md (keep it to essentials, since it loads every time), MCP, slash commands, subagents, hooks and skills.",
    "topic": "ai"
   },
   {
@@ -2160,7 +2154,7 @@
    "sent": "2026-04-11T14:21:54Z",
    "note": "Will Francis - AI + Marketing on TikTok",
    "creator": "willfrancis24",
-   "summary": "Five things to set up when you start with Claude: custom instructions, memory, writing styles and connecting your tools.",
+   "summary": "Five things to set up in your first 10 minutes with Claude, starting with custom instructions about who you are and how you work, then memory, writing styles and connected tools.",
    "topic": "ai"
   },
   {
@@ -2169,7 +2163,7 @@
    "sent": "2026-04-11T13:39:53Z",
    "note": "Claude skills",
    "creator": "nathanhodgson.ai",
-   "summary": "60+ open-source skills for Claude.",
+   "summary": "A free GitHub collection of 60+ Claude Code skills that create files, run code and control apps, including building presentations, making Excel models and analyzing competitors' ads.",
    "topic": "ai"
   },
   {
@@ -2178,7 +2172,7 @@
    "sent": "2026-04-11T13:07:23Z",
    "note": "Justyn | The AI Guy on TikTok",
    "creator": "justyn.ai",
-   "summary": "Top five skills for the Claude desktop app.",
+   "summary": "Five skills for the Claude desktop app, including Skill Creator (make your own), Stop Slop (removes AI writing habits) and Anthropic's Theme Factory (applies your brand guidelines to everything it makes).",
    "topic": "ai"
   },
   {
@@ -2187,7 +2181,7 @@
    "sent": "2026-04-11T13:03:35Z",
    "note": "Watch this!!!!!!! Claude",
    "creator": "",
-   "summary": "All 35 Claude Code concepts explained for non-coders.",
+   "summary": "A long beginner's guide to 35 Claude Code concepts for non-coders, in four sections from the essentials to advanced use.",
    "topic": "ai"
   },
   {
@@ -2196,7 +2190,7 @@
    "sent": "2026-04-05T13:12:32Z",
    "note": "Maurice Stv on TikTok",
    "creator": "",
-   "summary": "Five habits for walking energy and stamina.",
+   "summary": "A hip and lower back routine of leg swings and side lifts, 30 reps each, aimed at loosening up for easier walking.",
    "topic": "other"
   },
   {
@@ -2205,7 +2199,7 @@
    "sent": "2026-04-05T13:00:50Z",
    "note": "Empower Health + Performance on TikTok",
    "creator": "",
-   "summary": "Three exercises for SI joint pain in the low back or upper glute, aimed at glute tension, core stability and pelvic control.",
+   "summary": "Three exercises for SI joint pain, which usually shows up on one side of the lower back or glute and gets worse with sitting or stairs. They work on glute tension, core stability and pelvic control.",
    "topic": "other"
   },
   {
@@ -2214,7 +2208,7 @@
    "sent": "2026-04-05T02:34:57Z",
    "note": "yogawithkatharine on TikTok",
    "creator": "yogawithkatharine",
-   "summary": "Five movements for people who sit all day.",
+   "summary": "Five movements for people who sit all day: spine circles, elbow openers, shoulder twists, a low lunge twist and down dog pedals.",
    "topic": "other"
   },
   {
@@ -2223,7 +2217,7 @@
    "sent": "2026-04-05T01:34:04Z",
    "note": "yogawithkatharine on TikTok",
    "creator": "yogawithkatharine",
-   "summary": "Five daily mobility movements.",
+   "summary": "Five daily moves from a yoga instructor and physical therapist: a one-minute deep squat, 20 to 30 cat-cows, 8 to 10 thread-the-needles, 8 to 10 90/90s and a 10-second single-leg balance.",
    "topic": "other"
   },
   {
@@ -2232,7 +2226,7 @@
    "sent": "2026-04-05T02:44:40Z",
    "note": "nilitaichi.guide on TikTok",
    "creator": "nilitaichi.guide",
-   "summary": "A wall exercise to ease lower back tension and build core and hip stability.",
+   "summary": "A wall exercise for lower back tension: stand an arm's length away, push into the wall, lift your heels and raise one leg at a time. Five sets of 20.",
    "topic": "other"
   },
   {
@@ -2241,25 +2235,7 @@
    "sent": "2026-04-05T01:36:42Z",
    "note": "Taichi At Home on TikTok",
    "creator": "taichiathome",
-   "summary": "A tai chi leg swing and lift sequence for hip mobility and lower back stiffness.",
-   "topic": "other"
-  },
-  {
-   "id": "ZTkhSApQQ",
-   "url": "https://www.tiktok.com/t/ZTkhSApQQ/",
-   "sent": "2026-04-05T02:40:19Z",
-   "note": "SynerMuscle on TikTok",
-   "creator": "synermuscle",
-   "summary": "A hip flexor (iliopsoas) stretch for lower back pain.",
-   "topic": "other"
-  },
-  {
-   "id": "ZTkhSM54f",
-   "url": "https://www.tiktok.com/t/ZTkhSM54f/",
-   "sent": "2026-04-05T02:37:13Z",
-   "note": "SynerMuscle on TikTok",
-   "creator": "synermuscle",
-   "summary": "A lower back extension movement to restore mobility.",
+   "summary": "A tai chi sequence for stiff hips and lower back, 30 reps each: bent-leg swings, open-leg swings, single-leg swings and side leg lifts.",
    "topic": "other"
   },
   {
@@ -2268,7 +2244,7 @@
    "sent": "2026-04-05T02:42:08Z",
    "note": "DrHermit on TikTok",
    "creator": "",
-   "summary": "A fitness tip with only hashtags in the caption, so I can't tell what it covers.",
+   "summary": "Dr. Hermit's bedtime leg-swing routine, 60 reps each, for lower back and hip stiffness. The claims about changing your hip shape aren't something to count on.",
    "topic": "other"
   },
   {
@@ -2277,7 +2253,7 @@
    "sent": "2026-03-11T11:32:06Z",
    "note": "Harry Potter full cast audiobook",
    "creator": "",
-   "summary": "The full-cast audiobook of Harry Potter and the Order of the Phoenix, with Keira Knightley as Dolores Umbridge.",
+   "summary": "Keira Knightley on voicing Dolores Umbridge in the full-cast audiobook of Harry Potter and the Order of the Phoenix, from Audible.",
    "topic": "other"
   },
   {
@@ -2286,7 +2262,7 @@
    "sent": "2026-03-02T01:35:32Z",
    "note": "Claude stuff",
    "creator": "nocode.joshua",
-   "summary": "How to set up Claude as a complete beginner, with three free resources.",
+   "summary": "Three free resources for Claude beginners, including Anthropic's official skill library and its free course library.",
    "topic": "ai"
   },
   {
@@ -2295,7 +2271,7 @@
    "sent": "2026-02-28T02:24:57Z",
    "note": "CaTech on TikTok",
    "creator": "catech628",
-   "summary": "A cat icon for your Windows taskbar that shows CPU use in real time.",
+   "summary": "RunCat, a free Microsoft Store app that puts a cat on your taskbar that runs faster as CPU use rises. Right-click it to change the animal or color, or have it start with Windows.",
    "topic": "other"
   },
   {
@@ -2304,7 +2280,7 @@
    "sent": "2026-02-27T14:50:31Z",
    "note": "AI with NI on TikTok",
    "creator": "",
-   "summary": "Step 2 of setting up Claude Code: the creator's workspace folder structure.",
+   "summary": "Step 2 of setting up Claude Code: a workspace folder layout with a CLAUDE.md file (name, project overview and goals) and an \"about\" folder that explains your business.",
    "topic": "ai"
   },
   {
@@ -2313,7 +2289,7 @@
    "sent": "2026-02-26T17:19:01Z",
    "note": "Your Chief AI Officer on TikTok",
    "creator": "",
-   "summary": "Three resources to get more out of Claude.",
+   "summary": "Free resources for learning Claude, including Anthropic's 23-page PDF on how its own non-technical teams use Claude Code, and its library of use cases with prompt templates.",
    "topic": "ai"
   },
   {
@@ -2322,7 +2298,7 @@
    "sent": "2026-02-25T04:17:36Z",
    "note": "Hips",
    "creator": "thedocdir",
-   "summary": "For hip, glute or SI joint pain that feels like sciatica but may be a glute tendon problem that needs strengthening.",
+   "summary": "A physical therapist explains that pain at the side of the hip or under the glute can feel like sciatica but often comes from a glute tendon, which needs strengthening rather than deep stretching.",
    "topic": "other"
   },
   {
@@ -2340,7 +2316,7 @@
    "sent": "2026-02-14T22:22:02Z",
    "note": "Claude cowork",
    "creator": "",
-   "summary": "A 30-second tip on how to really use Claude Cowork.",
+   "summary": "A quick walkthrough for getting started with Claude Cowork, beginning with installing the Claude desktop app.",
    "topic": "ai"
   },
   {
@@ -2349,7 +2325,7 @@
    "sent": "2026-02-12T22:58:45Z",
    "note": "Lego transformers alternate builds",
    "creator": "",
-   "summary": "An alternate build of the LEGO Transformers Bumblebee set by Ransom Fern, with better proportions and a more dynamic robot mode.",
+   "summary": "Ransom Fern's alternate build of the LEGO Transformers Bumblebee, made only from the original set's pieces. The reviewer calls the original the worst LEGO set ever and loves this version.",
    "topic": "other"
   },
   {
@@ -2367,7 +2343,7 @@
    "sent": "2026-01-01T22:33:49Z",
    "note": "Cube",
    "creator": "",
-   "summary": "How to solve a Rubik's Cube.",
+   "summary": "A step-by-step Rubik's Cube solution, starting with the white cross and then a repeated four-move pattern to place the corners.",
    "topic": "other"
   },
   {
@@ -2376,7 +2352,7 @@
    "sent": "2026-01-01T19:55:02Z",
    "note": "Chipotle chicken",
    "creator": "csbruce",
-   "summary": "A copycat Chipotle chicken recipe with a chipotle-in-adobo and lime marinade.",
+   "summary": "A former Chipotle worker's copycat chicken: a blended marinade of canned chipotles in adobo, lime juice, adobo seasoning, oregano, cumin and onion powder. Amounts are in the video's caption.",
    "topic": "other"
   },
   {
@@ -2385,7 +2361,7 @@
    "sent": "2025-12-29T13:27:19Z",
    "note": "Tag conspiracy",
    "creator": "",
-   "summary": "A light history conspiracy theory about the game of tag.",
+   "summary": "A light \"conspiracy\" about the trading card boom, contrasting record demand now with the 90s, when everything was a trading card. You noted it as \"Tag conspiracy.\"",
    "topic": "other"
   },
   {
@@ -2394,7 +2370,7 @@
    "sent": "2025-12-24T02:48:36Z",
    "note": "Lego a wing",
    "creator": "",
-   "summary": "A custom LEGO Star Wars A-wing build.",
+   "summary": "A custom LEGO A-wing whose nose shape comes from one newer part, a 2x5 wedge in white. Instructions are on Rebrickable.",
    "topic": "other"
   },
   {
@@ -2403,7 +2379,7 @@
    "sent": "2025-12-23T23:54:27Z",
    "note": "Furo on TikTok",
    "creator": "",
-   "summary": "Hounded, an adventure game where you play a Border Collie tracking its missing owner by scent through a dark fantasy world, pitched as a dog version of Stray.",
+   "summary": "Hounded, an adventure game pitched as Stray with a dog. You play Duke, a border collie tracking his missing owner by scent through a fantasy world based on 18th-century Britain.",
    "topic": "other"
   },
   {
@@ -2412,7 +2388,7 @@
    "sent": "2025-12-23T03:34:57Z",
    "note": "Wizard theme hotel",
    "creator": "",
-   "summary": "A Harry Potter style wizard-themed hotel, Monte Cristo Getaway in Hillsboro, Ohio.",
+   "summary": "A tour of the wizard-themed romance suite at Monte Cristo Getaway in Hillsboro, Ohio, with secret tunnels, trap doors, riddles, slides, massage chairs and a moving train car.",
    "topic": "other"
   },
   {
@@ -2421,7 +2397,7 @@
    "sent": "2025-12-20T23:50:41Z",
    "note": "Ronnie | Cozy Gaming 🍄🌿 on TikTok",
    "creator": "",
-   "summary": "Five couch co-op games for two players, including LEGO Voyagers and Split Fiction.",
+   "summary": "Five couch co-op games for two, including LEGO Voyagers (two bricks looking for a spaceship), Unravel Two (yarn characters solving puzzles together) and Split Fiction.",
    "topic": "other"
   },
   {
@@ -2430,7 +2406,7 @@
    "sent": "2025-12-20T23:49:42Z",
    "note": "SetupsAI on TikTok",
    "creator": "",
-   "summary": "A website for designing your room in 3D.",
+   "summary": "A website for designing your home in 3D: enter exact dimensions, add walls, doors and windows, then drag in furniture from real brands like IKEA.",
    "topic": "other"
   },
   {
@@ -2439,7 +2415,7 @@
    "sent": "2025-12-19T12:03:14Z",
    "note": "digitalpianoschool on TikTok",
    "creator": "",
-   "summary": "An easy piano tutorial for \"Linus and Lucy\" from A Charlie Brown Christmas.",
+   "summary": "A note-by-note piano lesson for \"Linus and Lucy\" from A Charlie Brown Christmas, taught one hand at a time. The tricky part is the left-hand timing.",
    "topic": "other"
   },
   {
@@ -2448,7 +2424,7 @@
    "sent": "2025-12-13T02:31:59Z",
    "note": "Check out EnderToys’s video! #TikTok >",
    "creator": "endertoysprinting",
-   "summary": "A 3D-printed card scan station that lets you swipe trading cards past your phone to scan and sort them with a card app.",
+   "summary": "EnderToys' Scan Station for trading cards: set your phone on top and slide cards across a lit base into a bin while your scanning app reads them. It handles top loaders, and each bin holds 140+ cards.",
    "topic": "other"
   },
   {
@@ -2502,7 +2478,7 @@
    "sent": "2025-12-01T00:28:26Z",
    "note": "TV Friend on TikTok",
    "creator": "tv_friend",
-   "summary": "Six multi-season shows on Netflix: Killing Eve, In the Dark, Orphan Black, The Blacklist, Mr. Robot and Sneaky Pete.",
+   "summary": "Six multi-season shows on Netflix at the time: Killing Eve, In the Dark, Orphan Black, The Blacklist, Mr. Robot and Sneaky Pete.",
    "topic": "other"
   },
   {
@@ -2511,7 +2487,7 @@
    "sent": "2025-12-01T00:23:23Z",
    "note": "TV Friend on TikTok",
    "creator": "tv_friend",
-   "summary": "Six shows to binge: Nurse Jackie, Parenthood, The Americans, Peaky Blinders, Damages and The Killing.",
+   "summary": "Six shows to binge, with where they streamed at the time: Nurse Jackie and Peaky Blinders (Netflix), Parenthood, The Americans and The Killing (Hulu), and Damages (Tubi).",
    "topic": "other"
   },
   {
@@ -2520,7 +2496,7 @@
    "sent": "2025-12-01T00:26:20Z",
    "note": "Ricardo on TikTok",
    "creator": "inmyfactualopinion",
-   "summary": "TV shows cancelled too soon, like Winning Time, The Leftovers and Banshee.",
+   "summary": "Underrated TV shows few people know, starting with Banshee (with Antony Starr), plus The Leftovers and Winning Time.",
    "topic": "other"
   },
   {
@@ -2529,7 +2505,7 @@
    "sent": "2025-11-30T23:28:16Z",
    "note": "TV Friend on TikTok",
    "creator": "tv_friend",
-   "summary": "Six shows to binge: Animal Kingdom, Wentworth, Call the Midwife, Shameless, Queen of the South and Friday Night Lights.",
+   "summary": "Six shows to binge, with where they streamed at the time: Animal Kingdom and Queen of the South (Netflix), Wentworth (Roku Channel), Call the Midwife, Shameless (Hulu) and Friday Night Lights (Prime Video).",
    "topic": "other"
   },
   {
@@ -2538,7 +2514,7 @@
    "sent": "2025-11-15T02:09:38Z",
    "note": "Top Movies/Tv Shows on TikTok",
    "creator": "",
-   "summary": "Ten strange 80s sci-fi movies you may have forgotten.",
+   "summary": "Ten strange 80s sci-fi movies, including Battle Beyond the Stars, Spacehunter: Adventures in the Forbidden Zone and The Ice Pirates, with a bit of trivia on each.",
    "topic": "other"
   },
   {
@@ -2547,7 +2523,7 @@
    "sent": "2025-11-11T11:54:25Z",
    "note": "chrisfrombeachside on TikTok",
    "creator": "",
-   "summary": "Why RTV gasket maker comes in different colors and which to use where.",
+   "summary": "What each RTV gasket maker color is for: black for trim and weatherstripping (not oil), Ultra Black for oil pans and valve covers, Ultra Grey for rigid parts like timing covers, red for heat up to 650°F, plus copper.",
    "topic": "other"
   },
   {
@@ -2556,7 +2532,7 @@
    "sent": "2025-10-19T01:23:55Z",
    "note": "Pens",
    "creator": "bungustore",
-   "summary": "Ten overengineered Japanese pens, like the Pentel Calme, Uni-ball Zento and Uni Jetstream Edge.",
+   "summary": "Ten overengineered Japanese pens, including the extra-quiet Pentel Calme, a research lab pen that writes on almost anything, the Uni-ball Zento Signature, the low-vibration Zebra Blen and the Uni Jetstream Edge.",
    "topic": "other"
   },
   {
@@ -2565,7 +2541,7 @@
    "sent": "2025-10-16T01:52:53Z",
    "note": "Lego tiny desert garden",
    "creator": "yungaylaaa",
-   "summary": "The LEGO Botanicals tiny wildflower bouquet, which you noted as \"tiny desert garden.\"",
+   "summary": "A look at the LEGO Botanicals Tiny Wildflower Bouquet, found at Books-A-Million. She likes it more than the Tiny Desert Garden, the one you noted.",
    "topic": "other"
   },
   {
@@ -2583,7 +2559,7 @@
    "sent": "2025-10-12T18:17:41Z",
    "note": "Giant Lego Halloween parts",
    "creator": "ruth_amos",
-   "summary": "Ruth Amos decorates her giant 3D-printed LEGO-style tree for Halloween.",
+   "summary": "Ruth Amos decorates her giant 3D-printed LEGO-style tree for Halloween with oversized bats and spiders and built-in LEDs. The files are on Printables.",
    "topic": "other"
   },
   {
@@ -2592,7 +2568,7 @@
    "sent": "2025-10-09T00:00:20Z",
    "note": "Update AirPods",
    "creator": "",
-   "summary": "What's new in the iOS 26 AirPods firmware update 8A358.",
+   "summary": "What's in AirPods firmware 8A358 for iOS 26, which covers AirPods Pro 3, Pro 2 and AirPods 4, but not AirPods Max.",
    "topic": "other"
   },
   {
@@ -2601,7 +2577,7 @@
    "sent": "2025-10-02T13:26:22Z",
    "note": "ChatGTP map app integration",
    "creator": "robtheaiguy",
-   "summary": "A ChatGPT setting that connects it to 500+ apps.",
+   "summary": "Connecting ChatGPT to 500+ apps by turning on developer mode under connectors and adding Rube as a custom connector.",
    "topic": "ai"
   },
   {
@@ -2610,7 +2586,7 @@
    "sent": "2025-09-25T01:54:27Z",
    "note": "CarPlay lyrics",
    "creator": "melfromky",
-   "summary": "How to show Apple Music lyrics on your CarPlay screen in iOS 26.",
+   "summary": "Showing song lyrics on CarPlay in iOS 26: install the Dynamic Lyrics app, then add its widget from CarPlay's widget settings.",
    "topic": "other"
   },
   {
@@ -2619,7 +2595,7 @@
    "sent": "2025-09-16T02:52:43Z",
    "note": "Self Made Coders on TikTok",
    "creator": "",
-   "summary": "JSON Crack, a VS Code extension that turns JSON into a visual graph.",
+   "summary": "JSON Crack, a VS Code extension that turns a JSON file into a visual diagram from an icon in the top right corner.",
    "topic": "other"
   },
   {
@@ -2628,7 +2604,7 @@
    "sent": "2025-09-06T02:36:12Z",
    "note": "Windows reserved bandwidth",
    "creator": "",
-   "summary": "Boosting Wi-Fi speed on Windows, which you noted as \"reserved bandwidth.\"",
+   "summary": "A Windows tweak that sets the \"Limit reservable bandwidth\" policy to 0% in gpedit. Windows only reserves that bandwidth when a priority app needs it, so don't expect a real speed gain.",
    "topic": "other"
   },
   {
@@ -2646,7 +2622,7 @@
    "sent": "2025-08-27T01:52:04Z",
    "note": "Hallmark horror ornament",
    "creator": "grumpyysamm",
-   "summary": "A Hallmark Exorcist (Regan) Funko POP ornament with motion.",
+   "summary": "Hallmark's Exorcist Regan Funko POP ornament, which moves and cost $37.99. The buyer wishes it played music.",
    "topic": "other"
   },
   {
@@ -2655,7 +2631,7 @@
    "sent": "2025-08-25T00:28:25Z",
    "note": "Pot roast",
    "creator": "foodparables",
-   "summary": "A fall-apart-tender pot roast from a \"Granny's kitchen\" cooking account.",
+   "summary": "A slow cooker pot roast from a \"Granny's kitchen\" account: a chuck roast over beef broth with baby gold potatoes and vegetables.",
    "topic": "other"
   },
   {
@@ -2673,7 +2649,7 @@
    "sent": "2025-08-18T04:23:29Z",
    "note": "Headline news by weird Al",
    "creator": "tabithajean1980",
-   "summary": "A Weird Al style parody of news headlines.",
+   "summary": "A Weird Al style parody song about 90s headlines, starting with the Tonya Harding skating scandal.",
    "topic": "other"
   },
   {
@@ -2682,7 +2658,7 @@
    "sent": "2025-08-17T00:52:50Z",
    "note": "The Pig Room on TikTok",
    "creator": "",
-   "summary": "Why modular C&C cages are better than store-bought guinea pig cages.",
+   "summary": "Why C&C cages (grid cubes and corrugated plastic) beat pet store guinea pig cages: more room, any shape you like, and this one cost under $100 to build.",
    "topic": "other"
   },
   {
@@ -2709,7 +2685,7 @@
    "sent": "2025-07-15T01:19:23Z",
    "note": "Charm.li car data",
    "creator": "",
-   "summary": "Charm.li, a free site with car repair and service data, per your note.",
+   "summary": "Operation CHARM (charm.li), a free site with service manuals and labor times for many cars from about 1982 on, similar to the paid AllData service.",
    "topic": "other"
   },
   {
@@ -2718,7 +2694,7 @@
    "sent": "2025-05-17T01:35:13Z",
    "note": "ONE-UP MOTO GARAGE on TikTok",
    "creator": "",
-   "summary": "Motorcycle websites worth knowing.",
+   "summary": "Websites a motorcycle mechanic uses, including The O-Ring Store for odd sizes and Belmetric for hard-to-find hardware, fuel hose and electrical connectors.",
    "topic": "other"
   },
   {
@@ -2727,7 +2703,7 @@
    "sent": "2025-05-16T17:49:42Z",
    "note": "🤖It’s Better With Ai on TikTok",
    "creator": "itsbetterwithai",
-   "summary": "How to make an AI \"baby podcast\" video of yourself talking with your own voice.",
+   "summary": "How to make an AI \"baby podcast\" of yourself: have ChatGPT turn your photo into a baby in a studio, then use Dreamina's lip sync with your own voice.",
    "topic": "ai"
   },
   {
@@ -2736,7 +2712,7 @@
    "sent": "2025-04-29T21:49:59Z",
    "note": "Chatgtp setting",
    "creator": "",
-   "summary": "A prompt to make ChatGPT stop agreeing with everything and push back more.",
+   "summary": "A prompt to stop ChatGPT from agreeing with everything, posted when GPT-4o updates had made it overly flattering.",
    "topic": "ai"
   }
  ]
