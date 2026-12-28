@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:18:51Z",
+ "updated": "2026-12-28T14:22:01Z",
  "removed": [
   "ZPL39yXFG",
   "ZTPJo9t6F",
@@ -42,6 +42,24 @@
   "ZTP9UyJPA"
  ],
  "videos": [
+  {
+   "id": "ZTaJEWo4X",
+   "url": "https://www.tiktok.com/t/ZTaJEWo4X/",
+   "sent": "2026-12-27T19:52:40Z",
+   "note": "Agent building",
+   "creator": "gregisenberg",
+   "summary": "A photo slideshow from Greg Isenberg on building a capable AI agent in about half an hour. The agent interviews you with questions, and each answer fills in a line of a job file covering its mission, tasks, what it reads, what it may not do, what needs your OK, its schedule and what good work looks like.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTa1TWkNX",
+   "url": "https://www.tiktok.com/t/ZTa1TWkNX/",
+   "sent": "2026-12-27T02:24:49Z",
+   "note": "Action button",
+   "creator": "smartphonetoolbox",
+   "summary": "An iPhone tip for putting the Action Button to better use than the silent switch. Using the Shortcuts app, one press opens a small menu of your favorite actions, such as launching AI apps.",
+   "topic": "other"
+  },
   {
    "id": "ZPFqDcFXv",
    "url": "https://www.tiktok.com/t/ZPFqDcFXv/",
