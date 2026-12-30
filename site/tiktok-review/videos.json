@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:22:01Z",
+ "updated": "2026-12-30T14:23:20Z",
  "removed": [
   "ZPL39yXFG",
   "ZTPJo9t6F",
@@ -42,6 +42,87 @@
   "ZTP9UyJPA"
  ],
  "videos": [
+  {
+   "id": "ZTaLkrm4j",
+   "url": "https://www.tiktok.com/t/ZTaLkrm4j/",
+   "sent": "2026-12-29T22:23:40Z",
+   "note": "Blood",
+   "creator": "speedy_devv",
+   "summary": "Asks whether a newly built programming language is the best one for AI agents to write code in, comparing it against Python, JavaScript, C++, Rust, Go and Java.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFWaG62W",
+   "url": "https://www.tiktok.com/t/ZPFWaG62W/",
+   "sent": "2026-12-29T21:43:20Z",
+   "note": "Pickbits.Studio on TikTok",
+   "creator": "pickbits.studio",
+   "summary": "The trailer for Wildreach, a survival game from a one-person indie studio. You start alone in a mountain valley in summer, build a camp and then a cabin, farm, and share the land with deer, elk and hunting wolves while you get ready for the first winter.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFWDcPxY",
+   "url": "https://www.tiktok.com/t/ZPFWDcPxY/",
+   "sent": "2026-12-29T20:52:36Z",
+   "note": "EleventhFormStudio on TikTok",
+   "creator": "eleventhformstudio",
+   "summary": "A solo developer shows the space hauling game they are making because they never found the space game they wanted. The creator labels the video as AI-generated.",
+   "topic": "other"
+  },
+  {
+   "id": "ZPFWDuxGK",
+   "url": "https://www.tiktok.com/t/ZPFWDuxGK/",
+   "sent": "2026-12-29T20:51:22Z",
+   "note": "Leveling Up with Eric Siu on TikTok",
+   "creator": "levelingupofficial",
+   "summary": "A photo post from Eric Siu suggesting that instead of handing an AI your to-do list, you ask it for the ten most unreasonable tasks it could try for you, pick one and let it run. He says most will fail, but one that works is enough, and then you can aim the same prompt at your marketing.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTa8T5hAL",
+   "url": "https://www.tiktok.com/t/ZTa8T5hAL/",
+   "sent": "2026-12-29T19:19:45Z",
+   "note": "twentyaixyz on TikTok",
+   "creator": "twentyaixyz",
+   "summary": "Someone has AI build a simple racing game in the browser with three.js, then adds 11 graphics terms to the prompt one at a time, like reflections, shadows, smoke, heat haze and motion blur, and the game's look improves while the car keeps driving.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFWFxp2G",
+   "url": "https://www.tiktok.com/t/ZPFWFxp2G/",
+   "sent": "2026-12-29T19:15:41Z",
+   "note": "Jet game",
+   "creator": "twentyaixyz",
+   "summary": "The fighter jet version of the same idea: AI builds a basic jet game in three.js, then 11 graphics terms are added one by one, such as fractal terrain, a procedural city, ocean waves and volumetric clouds, and the scene upgrades while the jet is flying.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTa83vEGB",
+   "url": "https://www.tiktok.com/t/ZTa83vEGB/",
+   "sent": "2026-12-29T19:14:58Z",
+   "note": "nsaraev.archive on TikTok",
+   "creator": "nsaraev.archive",
+   "summary": "Shows Claude given seven of Andrej Karpathy's GitHub repos and one prompt, coming back with 76 linked notes in Obsidian, one idea per note, each pointing to the file and line it came from. A checker agent then reviewed 40 claims and found places where his projects contradict each other. The pitch is to do the same with your own files to build a second brain.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZPFWeDP2u",
+   "url": "https://www.tiktok.com/t/ZPFWeDP2u/",
+   "sent": "2026-12-29T18:34:42Z",
+   "note": "Everything",
+   "creator": "techwithjulie",
+   "summary": "Points to a GitHub repository called Everything that collects more than 50 free, open source alternatives to paid apps like Microsoft Office, Photoshop and CapCut, many of which you can try in the browser. Your note asks whether it has a Snagit clone.",
+   "topic": "other"
+  },
+  {
+   "id": "ZTa8Df9GR",
+   "url": "https://www.tiktok.com/t/ZTa8Df9GR/",
+   "sent": "2026-12-29T15:38:08Z",
+   "note": "Top Movies/Tv Shows on TikTok",
+   "creator": "topmoviestvshowsstudio",
+   "summary": "A countdown of ten hard science fiction films from this century that the creator thinks have been overlooked.",
+   "topic": "other"
+  },
   {
    "id": "ZTaJEWo4X",
    "url": "https://www.tiktok.com/t/ZTaJEWo4X/",
