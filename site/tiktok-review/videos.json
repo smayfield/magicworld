@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:21:23Z",
+ "updated": "2027-01-01T14:21:16Z",
  "removed": [
   "ZPL39yXFG",
   "ZTPJo9t6F",
@@ -42,6 +42,15 @@
   "ZTP9UyJPA"
  ],
  "videos": [
+  {
+   "id": "ZPFcC6ajB",
+   "url": "https://www.tiktok.com/t/ZPFcC6ajB/",
+   "sent": "2027-01-01T04:54:51Z",
+   "note": "Jonathan Acuña - Doctor AI on TikTok",
+   "creator": "imjonathanacuna",
+   "summary": "Jonathan Acuña shows a Claude Code mode that runs many helper agents in parallel, so Claude can keep working toward one goal on its own while he does other things.",
+   "topic": "ai"
+  },
   {
    "id": "YTJRTHCmY5",
    "url": "https://www.tiktok.com/t/YTJRTHCmY5/",
