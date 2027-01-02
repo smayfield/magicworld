@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:21:16Z",
+ "updated": "2027-01-02T14:21:12Z",
  "removed": [
   "ZPL39yXFG",
   "ZTPJo9t6F",
@@ -2830,6 +2830,15 @@
    "note": "Chatgtp setting",
    "creator": "",
    "summary": "A prompt to stop ChatGPT from agreeing with everything, posted when GPT-4o updates had made it overly flattering.",
+   "topic": "ai"
+  },
+  {
+   "id": "ZTaYgkTTH",
+   "url": "https://www.tiktok.com/t/ZTaYgkTTH/",
+   "sent": "2027-01-01T18:18:50Z",
+   "note": "Yusuf Digital Ventures on TikTok",
+   "creator": "yusufdigitalventures_26",
+   "summary": "A photo slideshow with eight ChatGPT prompts for personal finance, covering a money review, budgeting, cutting expenses, paying down debt, savings and an emergency fund. It reminds viewers that AI is no licensed adviser and big decisions need real advice.",
    "topic": "ai"
   }
  ]
